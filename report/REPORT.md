@@ -77,7 +77,7 @@ Following Dan Sullivan (*NoSQL for Mere Mortals*, Chapter 15) and our course fra
 - **Selected Subset:** **FIFA World Cup 2022** (`competition_id = 43`, `season_id = 106`) — **64 matches** (32 national teams, 829 players).
 - **Why This Subset:** The full StatsBomb repository spans dozens of competitions and gigabytes of JSON. FIFA World Cup 2022 is a complete, self-contained tournament of **191.83 MB** (234,637 raw JSON events) that downloads in **6.62 seconds**, transforms in **1.96 seconds**, and loads into Neo4j in under a minute on an 8 GB RAM laptop. It also features rich tactical contrasts (Spain's tiki-taka, Morocco's historic semi-final run, Argentina vs. France's 3-3 final with a pivotal 41st-minute double substitution, and 4 red/second-yellow cards).
 
-### Dataset Summary After ETL (`scripts/etl_clean_transform.mjs`)
+### Dataset Summary After ETL (`scripts/etl_clean_transform.py`)
 | Entity / Relationship | Count | CSV Size |
 |---|---:|---:|
 | `Team` nodes | 32 | 0.7 KB |
@@ -147,7 +147,7 @@ graph LR
 
 ### Environment & Reproducibility
 - **Database:** Neo4j Community Edition `5.26.0` via Docker (`docker-compose.yml`), configured with **APOC** and **Graph Data Science (GDS)** plugins and capped at **1 GB heap + 512 MB page cache** for an 8 GB RAM laptop.
-- **ETL & Analytics:** Node.js v24 (`scripts/download_statsbomb.mjs`, `scripts/etl_clean_transform.mjs`, `scripts/analyze_passing_networks.mjs`).
+- **ETL & Analytics:** Python 3 (`scripts/download_statsbomb.py`, `scripts/etl_clean_transform.py`, `scripts/analyze_passing_networks.py`).
 - **Neo4j Drivers & Scripts:** Native `LOAD CSV` (`cypher/02_load_csv.cypher`) + official Python `neo4j` driver batch loader (`scripts/ingest_neo4j.py`) and `PROFILE` benchmark suite (`scripts/benchmark_neo4j.py`).
 
 ### Repository Structure
@@ -160,11 +160,11 @@ project34-football-passing-networks/
 │   ├── 02_load_csv.cypher              # Bulk LOAD CSV with IN TRANSACTIONS batching
 │   └── 03_queries.cypher               # All 12 analytical & operational Cypher queries
 ├── scripts/
-│   ├── download_statsbomb.mjs          # Downloads all 64 WC 2022 matches (191.83 MB)
-│   ├── etl_clean_transform.mjs         # Data cleaning, DQ audit & CSV generation
+│   ├── download_statsbomb.py           # Downloads all 64 WC 2022 matches (191.83 MB)
+│   ├── etl_clean_transform.py          # Data cleaning, DQ audit & CSV generation
 │   ├── ingest_neo4j.py                 # Official Python driver batch ingestion
 │   ├── benchmark_neo4j.py              # Neo4j PROFILE benchmark (Raw vs Agg, Index on/off)
-│   └── analyze_passing_networks.mjs    # Full graph metrics, Brandes betweenness & SVG charts
+│   └── analyze_passing_networks.py     # Full graph metrics, Brandes betweenness & SVG charts
 ├── data/processed/                     # 10 clean CSVs + data_quality_report.json
 ├── results/analytics_results.json      # Verified real outputs for all queries
 ├── charts/                             # Generated SVG pitch networks & style scatter plot
@@ -292,7 +292,7 @@ Starter Network Topology: $|V| = 11$, $|E| = 82$, **Density $D = 0.7455$**, **Ce
 ## 8. Performance Evaluation & Scaling to Millions of Passes
 
 ### 8.1 Measured Design Comparison: Raw (`PASSED_TO`) vs. Aggregated (`PASSED_TO_AGG`)
-We benchmarked Model A (raw event-level edges) against Model B (aggregated match-pair edges) and indexed vs. unindexed lookups over 50 runs on the full 64-match FIFA World Cup 2022 dataset (`scripts/analyze_passing_networks.mjs`), and provide `scripts/benchmark_neo4j.py` for live Neo4j `PROFILE` verification (DB hits & latency):
+We benchmarked Model A (raw event-level edges) against Model B (aggregated match-pair edges) and indexed vs. unindexed lookups over 50 runs on the full 64-match FIFA World Cup 2022 dataset (`scripts/analyze_passing_networks.py`), and provide `scripts/benchmark_neo4j.py` for live Neo4j `PROFILE` verification (DB hits & latency):
 
 | Metric / Workload | Model A: Raw `PASSED_TO` | Model B: Aggregated `PASSED_TO_AGG` | Improvement |
 |---|---:|---:|---:|
@@ -368,10 +368,10 @@ In this project, we designed, built, and evaluated a Neo4j graph database for **
 ### Appendix A: Installation and Reproduction Instructions
 ```bash
 # 1. Download all 64 FIFA World Cup 2022 matches from StatsBomb Open Data (~192 MB)
-node scripts/download_statsbomb.mjs
+python scripts/download_statsbomb.py
 
 # 2. Clean, audit data quality, and generate Neo4j-ready CSVs in data/processed/
-node scripts/etl_clean_transform.mjs
+python scripts/etl_clean_transform.py
 
 # 3. Start Neo4j 5.26 Community Edition (with APOC & GDS, 1 GB heap cap)
 docker compose up -d
@@ -384,5 +384,5 @@ python scripts/ingest_neo4j.py --uri bolt://localhost:7687 --user neo4j --passwo
 python scripts/benchmark_neo4j.py
 
 # 6. Run local graph analytics & regenerate SVG charts
-node scripts/analyze_passing_networks.mjs
+python scripts/analyze_passing_networks.py
 ```

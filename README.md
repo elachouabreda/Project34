@@ -7,8 +7,8 @@ Dataset: **StatsBomb Open Data — FIFA World Cup 2022** (64 matches, 234,637 ra
 
 ### 1. Download & Transform Data (already included in `data/processed/`)
 ```bash
-node scripts/download_statsbomb.mjs      # Downloads all 64 WC 2022 matches (~192 MB)
-node scripts/etl_clean_transform.mjs     # Audits data quality & generates 10 Neo4j CSVs
+python scripts/download_statsbomb.py      # Downloads all 64 WC 2022 matches (~192 MB)
+python scripts/etl_clean_transform.py     # Audits data quality & generates 10 Neo4j CSVs
 ```
 
 ### 2. Start Neo4j Community Edition (Docker, 8 GB laptop safe)
@@ -30,7 +30,7 @@ python scripts/ingest_neo4j.py --uri bolt://localhost:7687 --user neo4j --passwo
 ### 4. Run Queries & Benchmarks
 - All 12 Cypher queries (with GDS centrality, variable-length goal chains, substitution & red-card slicing): `cypher/03_queries.cypher`
 - Neo4j `PROFILE` benchmark (Raw vs. Aggregated & With vs. Without Indexes): `python scripts/benchmark_neo4j.py`
-- Local graph analytics & SVG chart generator: `node scripts/analyze_passing_networks.mjs`
+- Local graph analytics & SVG chart generator: `python scripts/analyze_passing_networks.py`
 
 ## Deliverables
 - **Full Written Report:** `report/REPORT.md`
