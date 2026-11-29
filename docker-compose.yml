@@ -1,0 +1,32 @@
+services:
+  neo4j:
+    image: neo4j:5.26.0-community
+    container_name: nosql_project34_neo4j
+    restart: unless-stopped
+    ports:
+      - "7474:7474"   # Neo4j Browser HTTP
+      - "7687:7687"   # Bolt protocol
+    environment:
+      # Default credentials for local development (change in production)
+      NEO4J_AUTH: neo4j/football2022
+      # Memory limits tailored for a standard 8 GB RAM student laptop
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512m
+      # Enable APOC and Graph Data Science (GDS) plugins
+      NEO4J_PLUGINS: '["apoc", "graph-data-science"]'
+      NEO4J_dbms_security_procedures_unrestricted: apoc.*,gds.*
+      NEO4J_dbms_security_procedures_allowlist: apoc.*,gds.*
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+      - ./data/processed:/var/lib/neo4j/import:ro
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p football2022 'RETURN 1' || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+
+volumes:
+  neo4j_data:
+  neo4j_logs:

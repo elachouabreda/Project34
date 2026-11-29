@@ -1,0 +1,52 @@
+{
+  "etlDurationSeconds": 1.96,
+  "counts": {
+    "teams": 32,
+    "players": 829,
+    "matches": 64,
+    "matchPlayers": 1998,
+    "passesRaw": 56346,
+    "passesAgg": 15206,
+    "aggregationCompressionRatio": 3.71,
+    "shots": 1453,
+    "substitutions": 587,
+    "cards": 228
+  },
+  "csvBytes": {
+    "teams": 729,
+    "players": 41297,
+    "matches": 8753,
+    "played_in": 3056,
+    "match_players": 240178,
+    "passes_raw": 9399491,
+    "passes_agg": 1015040,
+    "shots": 217794,
+    "substitutions": 54662,
+    "cards": 22279
+  },
+  "dataQuality": {
+    "totalMatches": 64,
+    "totalEventsScanned": 234637,
+    "totalPassEvents": 68515,
+    "completedPassesWithRecipient": 56346,
+    "passesDroppedNoRecipient": 0,
+    "passesDroppedOutcomeNotComplete": 12169,
+    "passesDroppedPenaltyShootoutPeriod5": 0,
+    "passesDroppedSelfPass": 0,
+    "passesMissingLocation": 0,
+    "passesMissingEndLocation": 0,
+    "playersWithNullNickname": 494,
+    "shotsTotal": 1453,
+    "shotsPenaltyShootoutPeriod5Excluded": 41,
+    "goalsOpenPlayOrRegular": 169,
+    "substitutionsTotal": 587,
+    "cardsTotal": 228,
+    "yellowCards": 224,
+    "secondYellowCards": 3,
+    "redCards": 1,
+    "cardsFromFoulCommitted": 184,
+    "cardsFromBadBehaviour": 44,
+    "extraTimeMatches": 5,
+    "penaltyShootoutMatches": 5
+  }
+}

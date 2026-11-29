@@ -1,0 +1,830 @@
+playerId,name,nickname,country
+3625,Sofiane Boufal,Sofiane Boufal,Morocco
+3634,Abdelhamid Sabiri,Abdelhamid Sabiri,Morocco
+5219,Romain Saïss,Romain Saïss,Morocco
+5233,Munir Mohand Mohamedi,Munir,Morocco
+5234,Sofyan Amrabat,Sofyan Amrabat,Morocco
+5237,Hakim Ziyech,Hakim Ziyech,Morocco
+5245,Achraf Hakimi Mouh,Achraf Hakimi,Morocco
+6301,Youssef En-Nesyri,Youssef En-Nesyri,Morocco
+6785,Yassine Bounou,Yassine Bounou,Morocco
+7459,Jawad El Yamiq,Jawad El Yamiq,Morocco
+12149,Nayef Aguerd,Nayef Aguerd,Morocco
+15890,Noussair Mazraoui,Noussair Mazraoui,Morocco
+21214,Ilias Chair,Ilias Chair,Morocco
+21736,Zakaria Aboukhlal,Zakaria Aboukhlal,Morocco
+23774,Selim Amallah,Selim Amallah,Morocco
+31295,Yahia Attiyat allah,Yahia Attiyat allah,Morocco
+46258,Azzedine Ounahi,Azzedine Ounahi,Morocco
+59493,Abderrazak Hamdallah,Abderrazak Hamdallah,Morocco
+67700,Badr Banoun,Badr Banoun,Morocco
+102668,Yahya Jabrane,Yahya Jabrane,Morocco
+131037,Anass Zaroury,Anass Zaroury,Morocco
+139011,Ahmed Reda Tagnaouti,Ahmed Reda Tagnaouti,Morocco
+139016,Achraf Dari,Achraf Dari,Morocco
+149714,Abdessamad Ezzalzouli,Abde Ezzalzouli,Morocco
+156734,Bilal El Khannous,Bilal El Khannous,Morocco
+296254,Walid Cheddira,Walid Cheddira,Morocco
+4106,Ike Ugbo,Ike Ugbo,Canada
+9036,David Wallace Wotherspoon,David Wallace Wotherspoon,Canada
+9922,David Junior Hoilett,Junior Hoilett,Canada
+11187,Stephen Antunes Eustáquio,Stephen Antunes Eustáquio,Canada
+11846,Steven de Sousa Vitoria,Steven Vitória,Canada
+12365,Alphonso Davies,Alphonso Davies,Canada
+12770,Jonathan Osorio,Jonathan Osorio,Canada
+12779,Samuel Piette,Samuel Piette,Canada
+13885,Liam Fraser,Liam Fraser,Canada
+15958,Milan Borjan,Milan Borjan,Canada
+16120,Richie Laryea,Richie Laryea,Canada
+16252,Mark Anthony Kaye,Mark Anthony Kaye,Canada
+16459,Cyle Larin,Cyle Larin,Canada
+23363,Liam Millar,Liam Millar,Canada
+23640,Jonathan David,Jonathan David,Canada
+23760,Derek Cornelius,Derek Cornelius,Canada
+23828,Kamal Miller,Kamal Miller,Canada
+24024,Tajon Buchanan,Tajon Buchanan,Canada
+26348,Lucas Daniel Cavallini,Lucas Cavallini,Canada
+29758,Sam Adekugbe,Sam Adekugbe,Canada
+31684,Atiba Hutchinson,Atiba Hutchinson,Canada
+35707,Joel Waterman,Joel Waterman,Canada
+36794,Dayne Tristan St. Clair,Dayne St. Clair,Canada
+44703,Alistair Johnston,Alistair Johnston,Canada
+49259,James Pantemis,James Pantemis,Canada
+133229,Ismael Koné,Ismael Koné,Canada
+3205,Kyle Walker,Kyle Walker,England
+3233,Raheem Sterling,Raheem Sterling,England
+3244,John Stones,John Stones,England
+3308,Kieran Trippier,Kieran Trippier,England
+3318,Marcus Rashford,Marcus Rashford,England
+3336,Harry Maguire,Harry Maguire,England
+3382,Luke Shaw,Luke Shaw,England
+3468,Jordan Pickford,Jordan Pickford,England
+3474,Nick Pope,Nick Pope,England
+3532,Jordan Brian Henderson,Jordan Henderson,England
+3616,Callum Wilson,Callum Wilson,England
+3664,Trent Alexander-Arnold,Trent Alexander-Arnold,England
+3943,Declan Rice,Declan Rice,England
+4354,Phil Foden,Phil Foden,England
+4706,Kalvin Phillips,Kalvin Phillips,England
+7843,Mason Mount,Mason Mount,England
+9638,Jack Grealish,Jack Grealish,England
+9905,James Maddison,James Maddison,England
+9928,Conor Coady,Conor Coady,England
+10955,Harry Kane,Harry Kane,England
+10956,Eric Dier,Eric Dier,England
+22084,Bukayo Saka,Bukayo Saka,England
+22783,Aaron Ramsdale,Aaron Ramsdale,England
+22809,Ben White,Ben White,England
+29399,Conor Gallagher,Conor Gallagher,England
+30714,Jude Bellingham,Jude Bellingham,England
+5220,Morteza Pouraliganji,Morteza Pouraliganji,"Iran, Islamic Republic of"
+5222,Roozbeh Cheshmi,Roozbeh Cheshmi,"Iran, Islamic Republic of"
+5224,Sardar Azmoun,Sardar Azmoun,"Iran, Islamic Republic of"
+5226,Mehdi Taremi,Mehdi Taremi,"Iran, Islamic Republic of"
+5227,Alireza Safar Beiranvand,Alireza Beiranvand,"Iran, Islamic Republic of"
+5228,Seyed Majid Hosseini,Majid Hosseini,"Iran, Islamic Republic of"
+5230,Ehsan Hajsafi,Ehsan Hajsafi,"Iran, Islamic Republic of"
+5231,Karim Ansarifard,Karim Ansarifard,"Iran, Islamic Republic of"
+5235,Ramin Rezaeian,Ramin Rezaeian,"Iran, Islamic Republic of"
+5239,Alireza Jahanbakhsh,Alireza Jahanbakhsh,"Iran, Islamic Republic of"
+5240,Saman Ghoddos,Saman Ghoddos,"Iran, Islamic Republic of"
+5241,Vahid Amiri,Vahid Amiri,"Iran, Islamic Republic of"
+5720,Milad Mohammadi,Milad Mohammadi,"Iran, Islamic Republic of"
+5722,Saeid Ezatolahi Afagh,Saeid Ezatolahi,"Iran, Islamic Republic of"
+11224,Amir Abedzadeh,Amir Abedzadeh,"Iran, Islamic Republic of"
+23538,Sadegh Moharrami,Sadegh Moharrami,"Iran, Islamic Republic of"
+23874,Ali Gholizadeh,Ali Gholizadeh,"Iran, Islamic Republic of"
+124161,Mehdi Torabi,Mehdi Torabi,"Iran, Islamic Republic of"
+124167,Ahmad Nourollahi,Ahmad Nourollahi,"Iran, Islamic Republic of"
+124175,Mohammad Hossein Kanani Zadegan,Mohammad Hossein Kanani Zadegan,"Iran, Islamic Republic of"
+124177,Shoja Khalilzadeh,Shoja Khalilzadeh,"Iran, Islamic Republic of"
+124183,Payam Niazmand,Payam Niazmand,"Iran, Islamic Republic of"
+125818,Ali Karimi,Ali Karimi,"Iran, Islamic Republic of"
+125823,Seyed Hossein Hosseini,Seyed Hossein Hosseini,"Iran, Islamic Republic of"
+326758,Abolfazl Jalali,Abolfazl Jalali,"Iran, Islamic Republic of"
+2954,Youri Tielemans,Youri Tielemans,Belgium
+3077,Jan Vertonghen,Jan Vertonghen,Belgium
+3089,Kevin De Bruyne,Kevin De Bruyne,Belgium
+3176,Thomas Meunier,Thomas Meunier,Belgium
+3289,Romelu Lukaku Menama,Romelu Lukaku,Belgium
+3457,Michy Batshuayi Tunga,Michy Batshuayi,Belgium
+3509,Thibaut Courtois,Thibaut Courtois,Belgium
+3539,Simon Mignolet,Simon Mignolet,Belgium
+3621,Eden Hazard,Eden Hazard,Belgium
+5630,Dries Mertens,Dries Mertens,Belgium
+5632,Thorgan Hazard,Thorgan Hazard,Belgium
+5633,Yannick Ferreira Carrasco,Yannick Carrasco,Belgium
+5642,Axel Witsel,Axel Witsel,Belgium
+6331,Leander Dendoncker,Leander Dendoncker,Belgium
+6989,Timothy Castagne,Timothy Castagne,Belgium
+8240,Koen Casteels,Koen Casteels,Belgium
+8854,Wout Faes,Wout Faes,Belgium
+16275,Ikoma Loïs Openda,Loïs Openda,Belgium
+16281,Hans Vanaken,Hans Vanaken,Belgium
+16559,Leandro Trossard,Leandro Trossard,Belgium
+20005,Toby Alderweireld,Toby Alderweireld,Belgium
+23650,Jeremy Doku,Jérémy Doku,Belgium
+32688,Charles De Ketelaere,Charles De Ketelaere,Belgium
+43913,Arthur Theate,Arthur Theate,Belgium
+114832,Zeno Debast,Zeno Debast,Belgium
+3441,Nikola Vlašić,Nikola Vlašić,Croatia
+3471,Dejan Lovren,Dejan Lovren,Croatia
+5456,Mateo Kovačić,Mateo Kovačić,Croatia
+5460,Andrej Kramarić,Andrej Kramarić,Croatia
+5463,Luka Modrić,Luka Modrić,Croatia
+5468,Domagoj Vida,Domagoj Vida,Croatia
+5469,Marcelo Brozović,Marcelo Brozović,Croatia
+5474,Ivan Perišić,Ivan Perišić,Croatia
+7693,Bruno Petković,Bruno Petković,Croatia
+8654,Ante Budimir,Ante Budimir,Croatia
+11127,Borna Barišić,Borna Barišić,Croatia
+11603,Mario Pašalić,Mario Pašalić,Croatia
+12625,Borna Sosa,Borna Sosa,Croatia
+16527,Mislav Oršić,Mislav Oršić,Croatia
+16531,Dominik Livaković,Dominik Livaković,Croatia
+22041,Marko Livaja,Marko Livaja,Croatia
+28835,Ivica Ivušić,Ivica Ivušić,Croatia
+28914,Lovro Majer,Lovro Majer,Croatia
+29163,Josip Juranović,Josip Juranović,Croatia
+29342,Ivo Grbić,Ivo Grbić,Croatia
+32602,Kristijan Jakić,Kristijan Jakić,Croatia
+32689,Martin Erlić,Martin Erlić,Croatia
+33018,Joško Gvardiol,Joško Gvardiol,Croatia
+37148,Josip Šutalo,Josip Šutalo,Croatia
+39490,Luka Sučić,Luka Sučić,Croatia
+49337,Josip Stanišić,Josip Stanišić,Croatia
+2988,Memphis Depay,Memphis Depay,Netherlands
+3264,Vincent Janssen,Vincent Janssen,Netherlands
+3306,Nathan Aké,Nathan Aké,Netherlands
+3311,Daley Blind,Daley Blind,Netherlands
+3669,Virgil van Dijk,Virgil van Dijk,Netherlands
+4318,Davy Klaassen,Davy Klaassen,Netherlands
+6994,Marten de Roon,Marten de Roon,Netherlands
+7745,Steven Berghuis,Steven Berghuis,Netherlands
+7787,Stefan de Vrij,Stefan de Vrij,Netherlands
+7829,Wout Weghorst,Wout Weghorst,Netherlands
+7838,Remko Pasveer,Remko Pasveer,Netherlands
+7891,Teun Koopmeiners,Teun Koopmeiners,Netherlands
+8069,Matthijs de Ligt,Matthijs de Ligt,Netherlands
+8118,Frenkie de Jong,Frenkie de Jong,Netherlands
+8124,Tyrell Malacia,Tyrell Malacia,Netherlands
+8125,Denzel Dumfries,Denzel Dumfries,Netherlands
+8259,Steven Bergwijn,Steven Bergwijn,Netherlands
+8326,Andries Noppert,Andries Noppert,Netherlands
+16185,Justin Bijlow,Justin Bijlow,Netherlands
+20033,Luuk de Jong,Luuk de Jong,Netherlands
+20750,Cody Mathès Gakpo,Cody Gakpo,Netherlands
+21547,Noa Lang,Noa Lang,Netherlands
+21809,Jurriën David Norman Timber,Jurriën Timber,Netherlands
+21879,Kenneth Taylor,Kenneth Taylor,Netherlands
+32712,Jeremie Frimpong,Jeremie Frimpong,Netherlands
+39167,Xavi Simons,Xavi Simons,Netherlands
+12583,Carlos Armando Gruezo Arboleda,Carlos Gruezo,Ecuador
+12803,Romario Andrés Ibarra Mina,Romario Ibarra,Ecuador
+15486,Diego José Palacios Espinoza,Diego Palacios,Ecuador
+23830,Jhegson Sebastián Méndez Carabalí,Jhegson Méndez,Ecuador
+24085,Pervis Josué Estupiñán Tenorio,Pervis Estupiñán,Ecuador
+25083,Xavier Ricardo Arreaga Bermello,Xavier Arreaga,Ecuador
+25352,Robert Abel Arboleda Escobar,Robert Arboleda,Ecuador
+28511,Ángel Israel Mena Delgado,Ángel Mena,Ecuador
+28559,Enner Remberto Valencia Lastra,Enner Valencia,Ecuador
+30111,Felix Eduardo Torres Caicedo,Félix Torres,Ecuador
+31152,Gonzalo Jordy Plata Jiménez,Gonzalo Plata,Ecuador
+32677,Alexander Domínguez Carabalí,Alexander Domínguez,Ecuador
+34194,Eduar Ayrton Preciado García,Ayrton Preciado,Ecuador
+34396,Michael Steveen Estrada Martínez,Michael Estrada,Ecuador
+36148,José Adoni Cifuentes Charcopa,José Cifuentes,Ecuador
+37522,Hernán Ismael Galíndez,Hernán Galíndez,Ecuador
+37726,Moisés Isaac Caicedo Corozo,Moisés Caicedo,Ecuador
+37737,Angelo Smit Preciado Quiñónez,Angelo Preciado,Ecuador
+37742,Wellington Moisés Ramírez Preciado,Moisés Ramírez,Ecuador
+37945,Alan Steven Franco Palma,Alan Franco,Ecuador
+38004,Piero Martín Hincapié Reyna,Piero Hincapié,Ecuador
+40211,Jeremy Leonel Sarmiento Morante,Jeremy Sarmiento,Ecuador
+41593,Willian Joel Pacho Tenorio,Willian Pacho,Ecuador
+51969,Jackson Gabriel Porozo Vernaza,Jackson Porozo,Ecuador
+91090,Djorkaeff Neicer Reasco González,Djorkaeff Neicer Reasco González,Ecuador
+348757,Kevin José Rodríguez Cortez,Kevin Rodríguez,Ecuador
+3175,Eiji Kawashima,Eiji Kawashima,Japan
+3300,Maya Yoshida,Maya Yoshida,Japan
+3530,Hiroki Sakai,Hiroki Sakai,Japan
+5690,Yuto Nagatomo,Yuto Nagatomo,Japan
+5693,Gaku Shibasaki,Gaku Shibasaki,Japan
+8361,Ritsu Doan,Ritsu Doan,Japan
+8776,Takumi Minamino,Takumi Minamino,Japan
+8949,Takuma Asano,Takuma Asano,Japan
+9411,Daichi Kamada,Daichi Kamada,Japan
+23527,Junya Ito,Junya Ito,Japan
+23721,Wataru Endo,Wataru Endo,Japan
+23730,Takehiro Tomiyasu,Takehiro Tomiyasu,Japan
+25719,Shūichi Gonda,Shūichi Gonda,Japan
+29366,Daniel Schmidt,Daniel Schmidt,Japan
+29595,Ko Itakura,Ko Itakura,Japan
+30628,Daizen Maeda,Daizen Maeda,Japan
+31090,Takefusa Kubo,Takefusa Kubo,Japan
+37122,Yuki Soma,Yuki Soma,Japan
+37208,Ao Tanaka,Ao Tanaka,Japan
+37209,Miki Yamane,Miki Yamane,Japan
+37211,Kaoru Mitoma,Kaoru Mitoma,Japan
+37215,Shogo Taniguchi,Shogo Taniguchi,Japan
+37221,Hidemasa Morita,Hidemasa Morita,Japan
+38285,Ayase Ueda,Ayase Ueda,Japan
+95272,Hiroki Ito,Hiroki Ito,Japan
+100436,Shuto Machino,Shuto Machino,Japan
+3477,Álvaro Borja Morata Martín,Álvaro Morata,Spain
+3957,César Azpilicueta Tanco,César Azpilicueta,Spain
+4127,David Raya Martin,David Raya,Spain
+4353,Aymeric Laporte,Aymeric Laporte,Spain
+5199,Jorge Resurrección Merodio,Koke,Spain
+5203,Sergio Busquets i Burgos,Sergio Busquets,Spain
+5211,Jordi Alba Ramos,Jordi Alba,Spain
+5719,Marco Asensio Willemsen,Marco Asensio Willemsen,Spain
+5721,Daniel Carvajal Ramos,Daniel Carvajal,Spain
+6583,Carlos Soler Barragán,Carlos Soler,Spain
+6720,Pablo Sarabia García,Pablo Sarabia,Spain
+6748,Ferrán Torres García,Ferrán Torres,Spain
+6765,Rodrigo Hernández Cascante,Rodri,Spain
+6840,Marcos Llorente Moreno,Marcos Llorente,Spain
+6892,Pau Francisco Torres,Pau Torres,Spain
+9843,Robert Lynch Sanchez,Robert Sanchez,Spain
+11748,Unai Simón Mendibil,Unai Simón,Spain
+16532,Daniel Olmo Carvajal,Daniel Olmo,Spain
+30486,Pedro González López,Pedri,Spain
+30756,Anssumane Fati,Ansu Fati,Spain
+31953,Eric García Martret,Eric García,Spain
+35641,Hugo Guillamón Sanmartín,Hugo Guillamón,Spain
+39161,Alejandro Balde Martínez,Alejandro Balde,Spain
+50494,Yeremy Jesús Pino Santos,Yeremi Pino,Spain
+68574,Nicholas Williams Arthuer,Nico Williams,Spain
+133353,Pablo Martín Páez Gavira,Gavi,Spain
+3377,Timothy Weah,Timothy Weah,United States of America
+3658,DeAndre Yedlin,DeAndre Yedlin,United States of America
+4614,Antonee Robinson,Antonee Robinson,United States of America
+6806,Shaquell Moore,Shaq Moore,United States of America
+8246,Christian Pulisic,Christian Pulisic,United States of America
+8526,Weston McKennie,Weston McKennie,United States of America
+12352,Matthew Charles Turner,Matt Turner,United States of America
+12524,Walker Zimmerman,Walker Zimmerman,United States of America
+12746,Sean Johnson,Sean Johnson,United States of America
+12751,Tyler Adams,Tyler Adams,United States of America
+12757,Aaron Long,Aaron Long,United States of America
+13035,Kellyn Kai Perry-Acosta,Kellyn Kai Perry-Acosta,United States of America
+13442,Cristian Roldán León,Cristian Roldán León,United States of America
+15971,Cameron Carter-Vickers,Cameron Carter-Vickers,United States of America
+18242,Tim Ream,Tim Ream,United States of America
+21201,Ethan Horvath,Ethan Horvath,United States of America
+21881,Sergino Dest,Sergiño Dest,United States of America
+22008,Haji Wright,Haji Wright,United States of America
+22168,Joshua Sargent,Josh Sargent,United States of America
+22433,Jesus Ferreira,Jesus Ferreira,United States of America
+23789,Jordan Morris,Jordan Morris,United States of America
+24243,Brenden Aaronson,Brenden Aaronson,United States of America
+33274,Luca de la Torre,Luca de la Torre,United States of America
+34339,Giovanni Reyna,Giovanni Reyna,United States of America
+36830,Joseph Scally,Joe Scally,United States of America
+38792,Yunus Dimoara Musah,Yunus Dimoara Musah,United States of America
+3086,Ben Davies,Ben Davies,Wales
+3488,Wayne Hennessey,Wayne Hennessey,Wales
+3517,Aaron Ramsey,Aaron Ramsey,Wales
+3839,Tom Lockyer,Tom Lockyer,Wales
+3853,Kieffer Roberto Francisco Moore,Kieffer Moore,Wales
+4584,Adam Davies,Adam Davies,Wales
+4767,Chris Mepham,Chris Mepham,Wales
+4774,Connor Roberts,Connor Roberts,Wales
+4934,Ethan Ampadu,Ethan Ampadu,Wales
+6399,Gareth Frank Bale,Gareth Bale,Wales
+9540,Harry Wilson,Harry Wilson,Wales
+9914,Daniel Ward,Daniel Ward,Wales
+10928,Chris Gunter,Chris Gunter,Wales
+10931,Joe Allen,Joe Allen,Wales
+10932,Jonathan Williams,Jonathan Williams,Wales
+11250,Joe Rodon,Joe Rodon,Wales
+11252,Daniel James,Daniel James,Wales
+12014,Mark Thomas Harris,Mark Harris,Wales
+21446,Matthew Robert Smith,Matthew Smith,Wales
+22074,Joseff Morrell,Joseff Morrell,Wales
+29377,Brennan Johnson,Brennan Johnson,Wales
+33121,Benjamin Cabango,Ben Cabango,Wales
+33144,Dylan Levitt,Dylan Levitt,Wales
+34794,Neco Williams,Neco Williams,Wales
+50528,Sorba Thomas,Sorba Thomas,Wales
+82257,Rubin Colwill,Rubin Colwill,Wales
+2972,Marcus Thuram,Marcus Thuram,France
+3009,Kylian Mbappé Lottin,Kylian Mbappé,France
+3026,Adrien Rabiot,Adrien Rabiot,France
+3099,Hugo Lloris,Hugo Lloris,France
+3379,Alphonse Areola,Alphonse Areola,France
+3543,Steve Mandanda,Steve Mandanda,France
+3604,Olivier Giroud,Olivier Giroud,France
+4445,Jules Koundé,Jules Koundé,France
+5476,Benjamin Pavard,Benjamin Pavard,France
+5477,Ousmane Dembélé,Ousmane Dembélé,France
+5485,Raphaël Varane,Raphaël Varane,France
+5487,Antoine Griezmann,Antoine Griezmann,France
+6704,Theo Bernard François Hernández,Theo Hernández,France
+7153,Jordan Veretout,Jordan Veretout,France
+7345,Mattéo Guendouzi Olié,Mattéo Guendouzi,France
+7439,Axel Disasi,Axel Disasi,France
+8217,Kingsley Coman,Kingsley Coman,France
+8519,Dayotchanculle Upamecano,Dayotchanculle Upamecano,France
+10481,Aurélien Djani Tchouaméni,Aurélien Tchouaméni,France
+11135,Ibrahima Konaté,Ibrahima Konaté,France
+11990,Youssouf Fofana,Youssouf Fofana,France
+17592,William Saliba,William Saliba,France
+22097,Randal Kolo Muani,Randal Kolo,France
+24778,Eduardo Camavinga,Eduardo Camavinga,France
+3196,Wahbi Khazri,Wahbi Khazri,Tunisia
+3557,Naïm Sliti,Naïm Sliti,Tunisia
+3767,Ellyes Joris Skhiri,Ellyes Joris Skhiri,Tunisia
+5647,Ali Maâloul,Ali Maâloul,Tunisia
+5650,Ferjani Sassi,Ferjani Sassi,Tunisia
+5651,Yassine Meriah,Yassine Meriah,Tunisia
+5653,Mouez Hassen,Mouez Hassen,Tunisia
+5655,Dylan Daniel Mahmoud Bronn,Dylan Daniel Mahmoud Bronn,Tunisia
+6342,Aymen Mathlouthi,Balbouli,Tunisia
+6347,Ghilane Chalali,Ghilane Chalali,Tunisia
+9236,Mohamed Dräger,Mohamed Dräger,Tunisia
+16352,Issam Jebali,Issam Jebali,Tunisia
+23910,Youssef Msakni,Youssef Msakni,Tunisia
+25582,Nader Ghandri,Nader Ghandri,Tunisia
+30681,Ali Abdi,Ali Abdi,Tunisia
+32450,Montassar Omar Talbi,Montassar Omar Talbi,Tunisia
+35592,Anis Ben Slimane,Anis Slimane,Tunisia
+44955,Aïssa Bilal Laïdouni,Aïssa Laïdouni,Tunisia
+50988,Hannibal Mejbri,Hannibal Mejbri,Tunisia
+68749,Seifeddine Jaziri,Seifeddine Jaziri,Tunisia
+102816,Mohamed Ali Ben Romdhane,Mohamed Ali Ben Romdhane,Tunisia
+105943,Aymen Dahmen,Aymen Dahmen,Tunisia
+105944,Wajdi Kechrida,Wajdi Kechrida,Tunisia
+128793,Taha Yassine Khenissi,Taha Yassine Khenissi,Tunisia
+136296,Bechir Ben Said,Bechir Ben Said,Tunisia
+163049,Bilel Ifa,Bilel Ifa,Tunisia
+3141,André-Frank Zambo Anguissa,André Zambo Anguissa,Cameroon
+3499,Jean-Eric Maxim Choupo-Moting,Eric Maxim Choupo-Moting,Cameroon
+3551,Karl Brillant Toko Ekambi,Karl Toko Ekambi,Cameroon
+3639,Georges-Kévin Nkoudou Mbida,Georges-Kevin N'Koudou,Cameroon
+4935,Bryan Mbeumo,Bryan Mbeumo,Cameroon
+7426,Jean-Charles Castelletto,Jean-Charles Castelletto,Cameroon
+7472,Nicolas Alexis Julio N'Koulou Ndoubena,Nicolas N'Koulou,Cameroon
+7551,Enzo Ebosse,Enzo Ebosse,Cameroon
+8064,André Onana,André Onana,Cameroon
+8591,Samuel Yves Oum Gwet,Samuel Gouet,Cameroon
+10530,Jules Olivier Ntcham,Olivier Ntcham,Cameroon
+11174,Vincent Paté Aboubakar,Vincent Aboubakar,Cameroon
+12623,Pierre Kunde Malong,Pierre Kunde,Cameroon
+13454,Nouhou Tolo,Nouhou Tolo,Cameroon
+15326,Devis Rogers Epassy Mboka,Devis Epassy,Cameroon
+16014,Jean Pierre Nsamé,Jean Pierre Nsamé,Cameroon
+16015,Nicolas Moumi Ngamaleu,Moumi Ngamaleu,Cameroon
+16346,Ngoran Suiru Fai Collins,Collins Fai,Cameroon
+21456,Olivier Mbaissidara Mbaizo,Olivier Mbaizo,Cameroon
+28966,Gaël Ondoua,Gaël Ondoua,Cameroon
+30016,Martin Hongla Yma II,Martin Hongla Yma II,Cameroon
+33813,Jerome Ngom Mbekeli,Jerome Mbekeli,Cameroon
+44842,Simon Brady Ngapandouetnbu,Simon Brady Ngapandouetnbu,Cameroon
+46903,Christian Mougang Bassogog,Christian Bassogog,Cameroon
+74588,Christopher Wooh,Christopher Wooh,Cameroon
+349913,Souaibou Marou,Souaibou Marou,Cameroon
+3500,Granit Xhaka,Granit Xhaka,Switzerland
+3533,Xherdan Shaqiri,Xherdan Shaqiri,Switzerland
+3913,Edimilson Fernandes,Edimilson Fernandes,Switzerland
+5537,Fabian Lukas Schär,Fabian Schär,Switzerland
+5538,Denis Lemi Zakaria Lako Lado,Denis Zakaria,Switzerland
+5543,Haris Seferović,Haris Seferović,Switzerland
+5544,Ricardo Iván Rodríguez Araya,Ricardo Rodríguez,Switzerland
+5545,Breel-Donald Embolo,Breel Embolo,Switzerland
+5549,Manuel Obafemi Akanji,Manuel Akanji,Switzerland
+5550,Yann Sommer,Yann Sommer,Switzerland
+6983,Remo Freuler,Remo Freuler,Switzerland
+7796,Silvan Widmer,Silvan Widmer,Switzerland
+8561,Fabian Frei,Fabian Frei,Switzerland
+8814,Nico Elvedi,Nico Elvedi,Switzerland
+16016,Michel Aebischer,Michel Aebischer,Switzerland
+16022,Christian Fassnacht,Christian Fassnacht,Switzerland
+16026,Djibril Sow,Djibril Sow,Switzerland
+17974,Gregor Kobel,Gregor Kobel,Switzerland
+29003,Jonas Omlin,Jonas Omlin,Switzerland
+29006,Noah Okafor,Noah Okafor,Switzerland
+29012,Eray Ervin Cömert,Eray Cömert,Switzerland
+30401,Ruben Vargas,Ruben Vargas,Switzerland
+41655,Ardon Jashari,Ardon Jashari,Switzerland
+46313,Philipp Köhn,Philipp Köhn,Switzerland
+50436,Fabian Rieder,Fabian Rieder,Switzerland
+2989,Alexander Djiku,Alexander Djiku,Ghana
+3347,André Ayew Pelé,André Ayew,Ghana
+3450,Jordan Ayew,Jordan Ayew,Ghana
+3709,Daniel Amartey,Daniel Amartey,Ghana
+6383,Thomas Teye Partey,Thomas Partey,Ghana
+6393,Iñaki Williams Arthuer,Iñaki Williams,Ghana
+8108,Lawrence Ati-Zigi,Lawrence Ati-Zigi,Ghana
+9286,Antoine Semenyo,Antoine Semenyo,Ghana
+9859,Elisha Owusu,Elisha Owusu,Ghana
+12259,Denis Odoi,Denis Odoi,Ghana
+12325,Abdul Rahman Baba,Baba Rahman,Ghana
+16555,Joseph Aidoo,Joseph Aidoo,Ghana
+17033,Mohammed Kudus,Mohammed Kudus,Ghana
+23615,Gideon Mensah,Gideon Mensah,Ghana
+28616,Daniel-Kofi Kyereh,Daniel-Kofi Kyereh,Ghana
+30519,Mohamed Salisu,Mohamed Salisu,Ghana
+31029,Salis Abdul Samed,Salis Abdul Samed,Ghana
+33602,Tariq Lamptey,Tariq Lamptey,Ghana
+35658,Kamaldeen Sulemana,Kamaldeen Sulemana,Ghana
+43891,Kamal Sowah,Kamal Sowah,Ghana
+44225,Osman Bukari,Osman Bukari,Ghana
+45047,Alidu Seidu,Alidu Seidu,Ghana
+52091,Abdul Manaf Nurudeen,Abdul Manaf Nurudeen,Ghana
+136305,Daniel Afriyie Barnieh,Daniel Afriyie Barnieh,Ghana
+136306,Abdul Fatawu Issahaku,Abdul Fatawu,Ghana
+147563,Ibrahim Danlad,Ibrahim Danlad,Ghana
+3193,Bernardo Mota Veiga de Carvalho e Silva,Bernardo Silva,Portugal
+4272,João Mário Naval da Costa Eduardo,João Mário,Portugal
+5204,Bruno Miguel Borges Fernandes,Bruno Fernandes,Portugal
+5205,Rui Pedro dos Santos Patrício,Rui Patrício,Portugal
+5206,Rúben Santos Gato Alves Dias,Rúben Dias,Portugal
+5207,Cristiano Ronaldo dos Santos Aveiro,Cristiano Ronaldo,Portugal
+5209,Raphaël Adelino José Guerreiro,Raphaël Guerreiro,Portugal
+5214,William Silva de Carvalho,William Carvalho,Portugal
+5218,André Miguel Valente Silva,André Silva,Portugal
+7005,João Pedro Cavaco Cancelo,João Cancelo,Portugal
+9927,Rúben Diogo Da Silva Neves,Rúben Neves,Portugal
+10868,Ricardo Jorge Luz Horta,Ricardo Horta,Portugal
+11184,Otávio Edmilson da Silva Monteiro,Otávio Edmilson da Silva Monteiro,Portugal
+12041,João Félix Sequeira,João Félix,Portugal
+12169,João Maria Lobo Alves Palhinha Gonçalves,João Palhinha,Portugal
+13621,Danilo Luís Hélio Pereira,Danilo Pereira,Portugal
+16028,José Diogo Dalot Teixeira,Diogo Dalot,Portugal
+18360,Rafael Alexandre Conceição Leão,Rafael Leão,Portugal
+18866,José Pedro Malheiro de Sá,José Sá,Portugal
+20016,Kléper Laveran Lima Ferreira,Pepe,Portugal
+32975,Diogo Meireles Costa,Diogo Costa,Portugal
+34639,Vitor Machado Ferreira,Vitinha,Portugal
+38803,Gonçalo Matias Ramos,Gonçalo Ramos,Portugal
+40874,Matheus Luiz Nunes,Matheus Nunes,Portugal
+143854,António João Pereira Albuquerque Tavares Silva,António Silva,Portugal
+2941,Ismaïla Sarr,Ismaïla Sarr,Senegal
+3404,Youssouf Sabaly,Youssouf Sabaly,Senegal
+3436,Idrissa Gana Gueye,Idrissa Gueye,Senegal
+3675,Fodé Ballo Touré,Fodé Ballo Touré,Senegal
+3684,Cheikhou Kouyaté,Cheikhou Kouyaté,Senegal
+4506,Nampalys Mendy,Nampalys Mendy,Senegal
+5675,Kalidou Koulibaly,Kalidou Koulibaly,Senegal
+7379,Edouard Mendy,Edouard Mendy,Senegal
+8553,Abdou Diallo,Abdou Diallo,Senegal
+8870,Alfred Benjamin Gomis,Alfred Gomis,Senegal
+10603,Mamadou Loum N'Diaye,Mamadou N'Diaye,Senegal
+13314,Famara Diedhiou,Famara Diédhiou,Senegal
+15970,Pape Abou Cissé,Pape Abou Cissé,Senegal
+17456,Timothy Dieng,Seny Dieng,Senegal
+20611,Boulaye Dia,Boulaye Dia,Senegal
+20758,Krépin Diatta,Krépin Diatta,Senegal
+21026,Pape Gueye,Pape Gueye,Senegal
+31751,Pathé Ismaël Ciss,Pathé Ismaël Ciss,Senegal
+32915,Ismail Jakobs,Ismail Jakobs,Senegal
+34893,Moustapha Name,Moustapha Name,Senegal
+39595,Formose Mendy,Formose Mendy,Senegal
+50497,Nicolas Jackson,Nicolas Jackson,Senegal
+50498,Pape Matar Sarr,Pape Sarr,Senegal
+80484,Iliman Ndiaye,Iliman Ndiaye,Senegal
+88123,Cheikh Ahmadou Bamba Mbacke Dieng,Bamba Dieng,Senegal
+312414,Moussa N''Diaye,Moussa N''Diaye,Senegal
+3034,Kamil Glik,Kamil Glik,Poland
+3637,Grzegorz Krychowiak,Grzegorz Krychowiak,Poland
+4626,Jan Bednarek,Jan Bednarek,Poland
+4664,Sebastian Szymański,Sebastian Szymański,Poland
+4682,Robert Gumny,Robert Gumny,Poland
+4685,Artur Jędrzejczyk,Artur Jędrzejczyk,Poland
+4734,Matty Cash,Matty Cash,Poland
+5660,Piotr Zieliński,Piotr Zieliński,Poland
+5665,Arkadiusz Milik,Arkadiusz Milik,Poland
+5667,Kamil Grosicki,Kamil Grosicki,Poland
+5668,Robert Lewandowski,Robert Lewandowski,Poland
+5669,Wojciech Szczęsny,Wojciech Szczęsny,Poland
+5673,Bartosz Bereszyński,Bartosz Bereszyński,Poland
+7979,Przemysław Frankowski,Przemysław Frankowski,Poland
+8021,Szymon Żurkowski,Szymon Żurkowski,Poland
+8704,Mateusz Wieteska,Mateusz Wieteska,Poland
+8714,Damian Szymański,Damian Szymański,Poland
+8836,Karol Świderski,Karol Świderski,Poland
+11508,Łukasz Skorupski,Łukasz Skorupski,Poland
+11737,Krystian Bielik,Krystian Bielik,Poland
+12493,Krzysztof Piątek,Krzysztof Piątek,Poland
+24413,Kamil Grabara,Kamil Grabara,Poland
+28453,Michał Skóraś,Michał Skóraś,Poland
+31955,Jakub Kamiński,Jakub Kamiński,Poland
+44166,Jakub Piotr Kiwior,Jakub Piotr Kiwior,Poland
+50502,Nicola Zalewski,Nicola Zalewski,Poland
+5173,Abdullah Ibrahim Otayf,Abdullah Otayf,Saudi Arabia
+5187,Salem Mohammed Al Dawsari,Salem Al Dawsari,Saudi Arabia
+5188,Hattan Babhir,Hattan Babhir,Saudi Arabia
+5191,Mohammed Al Burayk,Mohammed Al Burayk,Saudi Arabia
+5713,Mohammed Kanoo,Mohammed Kanoo,Saudi Arabia
+5714,Mohammed Khalil Al Owais,Mohammed Al Owais,Saudi Arabia
+5715,Ali Albulayhi,Ali Albulayhi,Saudi Arabia
+51094,Abdulelah Al Amri,Abdulelah Al Amri,Saudi Arabia
+51096,Ali Al Hassan,Ali Al-Hassan,Saudi Arabia
+51099,Firas Tariq Nasser Al Albirakan,Firas Albirakan,Saudi Arabia
+51103,Abdullah Mohammed Madu,Abdullah Madu,Saudi Arabia
+51469,Saleh Khalid Al Shehri,Saleh Al Shehri,Saudi Arabia
+51546,Hassan Mohammed Al-Tambakti,Hassan Mohammed Al Tambakti,Saudi Arabia
+51632,Sami Khalil Al Naji,Sami Al Naji,Saudi Arabia
+51663,Mohammed Al Rubaie Al Yami,Mohammed Al Yami,Saudi Arabia
+51705,Abdulrahman Al-Obood,Abdulrahman Al Obod,Saudi Arabia
+51710,Saud Abdullah Abdul Hamid,Saud Abdul Hamid,Saudi Arabia
+54144,Nawaf Shaker Al Abid,Nawaf Al Abid,Saudi Arabia
+54149,Nawaf Alaqidi,Nawaf Alaqidi,Saudi Arabia
+56755,Abdulelah Saad Hameed Al-Malki,Abdulelah Al Malki,Saudi Arabia
+57620,Sultan Abdullah Salim Al Ghannam,Sultan Al Ghanam,Saudi Arabia
+74623,Nasser Al Dawsari,Nasser Al Dawsari,Saudi Arabia
+121539,Haitham Mohammed Asiri,Haitham Asiri,Saudi Arabia
+40784,Akram Hassan Afif,Akram Afif,Qatar
+124488,Hassan Khalid Al Heidos,Hassan Al Heidos,Qatar
+124490,Ahmed Alaa Eldin Abdelmotaal,Ahmed Alaa Eldin,Qatar
+124492,Karim Boudiaf,Karim Boudiaf,Qatar
+124493,Boualem Khoukhi,Boualem Khoukhi,Qatar
+124494,Abdelkarim Hassan Al Haj Fadlalla,Abdelkarim Hassan,Qatar
+124495,Almoez Ali Zainalabiddin Abdulla,Almoez Ali,Qatar
+124496,Saad Abdullah Al Sheeb,Saad Al Sheeb,Qatar
+124500,Assim Omer Al Haj Madibo,Assim Madibo,Qatar
+124503,Bassam Hisham Al Rawi,Bassam Hisham,Qatar
+124504,Tarek Salman Salman,Tarek Salman,Qatar
+124506,Pedro Miguel Correia,Pedro Miguel Correia,Qatar
+124510,Meshaal Aissa Barsham,Meshaal Barsham,Qatar
+124512,Mosaab Khoder Jibril,Mosaab Khoder,Qatar
+124514,Abdulaziz Hatem Mohammed Abdullah,Abdulaziz Hatem,Qatar
+124526,Salem Ali Al Hajri,Salem Al Hajri,Qatar
+124899,Ismaeel Mohammad Mohammad,Ismaeel Mohammad,Qatar
+124900,Homam Alamin Ahmed,Homam Ahmed,Qatar
+124901,Mohammed Muntari,Mohammed Muntari,Qatar
+124909,Mohammed Waed Abdulwahhab Al Bayati,Mohammed Al Bayati,Qatar
+126962,Jassem Gaber Abdulsallam,Jassem Abdulsallam,Qatar
+130272,Yousef Hassan Mohamed Ali,Yousef Hassan,Qatar
+146267,Khalid Muneer Mazeed,Khalid Muneer Mazeed,Qatar
+149463,Ali Assadalla Thaimn Qambar,Ali Assadalla,Qatar
+150429,Mostafa Taerk Mashaal,Mostafa Mashaal,Qatar
+157455,Naif Abdulraheem Al Hadhrami,Naif Al Hadhrami,Qatar
+3043,Christian Dannemann Eriksen,Christian Eriksen,Denmark
+3570,Pierre-Emile Højbjerg,Pierre-Emile Højbjerg,Denmark
+3815,Kasper Schmeichel,Kasper Schmeichel,Denmark
+3959,Andreas Christensen,Andreas Christensen,Denmark
+4447,Martin Braithwaite Christensen,Martin Braithwaite,Denmark
+5524,Jens Stryger Larsen,Jens Stryger Larsen,Denmark
+5534,Simon Thorup Kjær,Simon Kjær,Denmark
+5536,Yussuf Yurary Poulsen,Yussuf Poulsen,Denmark
+5732,Andreas Evald Cornelius,Andreas Cornelius,Denmark
+6302,Kasper Dolberg,Kasper Dolberg,Denmark
+6797,Daniel Wass,Daniel Wass,Denmark
+7097,Christian Nørgaard,Christian Nørgaard,Denmark
+8247,Joachim Andersen,Joachim Andersen,Denmark
+12420,Frederik Rønnow,Frederik Rønnow,Denmark
+16190,Rasmus Nissen Kristensen,Rasmus Kristensen,Denmark
+16294,Robert Skov,Robert Skov,Denmark
+16554,Joakim Mæhle,Joakim Maehle,Denmark
+17042,Andreas Skov Olsen,Andreas Skov Olsen,Denmark
+17043,Victor Nelsson,Victor Nelsson,Denmark
+18722,Mathias Jensen,Mathias Jensen,Denmark
+21261,Jonas Older Wind,Jonas Wind,Denmark
+24443,Mikkel Damsgaard,Mikkel Damsgaard,Denmark
+24547,Alexander Hartmann Bah,Alexander Bah,Denmark
+27038,Oliver Christensen,Oliver Christensen,Denmark
+27569,Jesper Lindstrøm,Jesper Lindstrøm,Denmark
+3053,Leroy Sané,Leroy Sané,Germany
+3167,Antonio Rüdiger,Antonio Rüdiger,Germany
+4440,Kevin Trapp,Kevin Trapp,Germany
+5555,Julian Brandt,Julian Brandt,Germany
+5562,Thomas Müller,Thomas Müller,Germany
+5570,Manuel Neuer,Manuel Neuer,Germany
+5579,Joshua Kimmich,Joshua Kimmich,Germany
+6322,Niklas Süle,Niklas Süle,Germany
+6324,Leon Goretzka,Leon Goretzka,Germany
+8227,Mario Götze,Mario Götze,Germany
+8400,Serge Gnabry,Serge Gnabry,Germany
+8507,Lukas Klostermann,Lukas Klostermann,Germany
+8511,Thilo Kehrer,Thilo Kehrer,Germany
+8546,Niclas Füllkrug,Niclas Füllkrug,Germany
+8804,Jonas Hofmann,Jonas Hofmann,Germany
+8808,Matthias Ginter,Matthias Ginter,Germany
+8945,Christian Günter,Christian Günter,Germany
+8966,Kai Havertz,Kai Havertz,Germany
+10287,İlkay Gündoğan,İlkay Gündoğan,Germany
+12034,David Raum,David Raum,Germany
+20055,Marc-André ter Stegen,Marc-André ter Stegen,Germany
+24118,Nico Schlotterbeck,Nico Schlotterbeck,Germany
+24916,Armel Bella-Kotchap,Armel Bella-Kotchap,Germany
+35609,Karim-David Adeyemi,Karim-David Adeyemi,Germany
+38837,Youssoufa Moukoko,Youssoufa Moukoko,Germany
+39565,Jamal Musiala,Jamal Musiala,Germany
+5527,Thomas Delaney,Thomas Delaney,Denmark
+5563,José Andrés Guardado Hernández,Andrés Guardado,Mexico
+5567,Edson Omar Álvarez Velázquez,Edson Álvarez,Mexico
+5568,Raúl Alonso Jiménez Rodríguez,Raúl Jiménez,Mexico
+5571,Hirving Rodrigo Lozano Bahena,Hirving Lozano,Mexico
+5573,Héctor Alfredo Moreno Herrera,Héctor Moreno,Mexico
+5575,Héctor Miguel Herrera López,Héctor Herrera,Mexico
+5576,Jesús Daniel Gallardo Vasconcelos,Jesús Gallardo,Mexico
+5577,Francisco Guillermo Ochoa Magaña,Guillermo Ochoa,Mexico
+11388,Néstor Alejandro Araújo Razo,Néstor Araujo,Mexico
+15452,Carlos Uriel Antuna Romero,Uriel Antuna,Mexico
+15872,Érick Gabriel Gutiérrez Galaviz,Erick Gutiérrez,Mexico
+26280,Orbelín Pineda Alvarado,Orbelín Pineda,Mexico
+26297,Carlos Alberto Rodríguez Gómez,Carlos Alberto Rodríguez,Mexico
+26301,Ernesto Alexis Vega Rojas,Alexis Vega,Mexico
+26318,Rogelio Gabriel Funes Mori,Rogelio Funes Mori,Mexico
+26336,Johan Felipe Vásquez Ibarra,Johan Vásquez,Mexico
+26368,César Jasib Montes Castro,César Montes,Mexico
+26375,Roberto Carlos Alvarado Hernández,Roberto Alvarado,Mexico
+26386,Luis Francisco Romo Barrón,Luis Romo,Mexico
+26389,Alfredo Talavera Díaz,Alfredo Talavera,Mexico
+26400,Henry Josué Martín Mex,Henry Martín,Mexico
+26406,Jorge Eduardo Sánchez Ramos,Jorge Sánchez,Mexico
+27896,Gerardo Daniel Arteaga Zamora,Gerardo Arteaga,Mexico
+28522,Rodolfo Cota Robles,Rodolfo Cota,Mexico
+28825,Luis Gerardo Chávez Magallón,Luis Chávez,Mexico
+30500,Kevin Nahin Álvarez Campos,Kevin Álvarez,Mexico
+48347,Amadou Onana,Amadou Onana,Belgium
+3063,Danilo Luiz da Silva,Danilo,Brazil
+3067,Ederson Santana de Moraes,Ederson Moraes,Brazil
+3202,Gabriel Fernando de Jesus,Gabriel Jesus,Brazil
+3247,Fábio Henrique Tavares,Fabinho,Brazil
+3280,Richarlison de Andrade,Richarlison,Brazil
+3295,Thiago Emiliano da Silva,Thiago Silva,Brazil
+4324,Daniel Alves da Silva,Dani Alves,Brazil
+4372,Marcos Aoás Corrêa,Marquinhos,Brazil
+5539,Carlos Henrique Casimiro,Casemiro,Brazil
+5547,Alisson Ramsés Becker,Alisson,Brazil
+6945,Alex Sandro Lobo Silva,Alex Sandro,Brazil
+9904,Frederico Rodrigues Santos,Fred,Brazil
+10595,Raphael Dias Belloli,Raphinha,Brazil
+11183,Alex Nicolao Telles,Alex Telles,Brazil
+11493,Gleison Bremer Silva Nascimento,Bremer,Brazil
+13620,Éder Gabriel Militão,Éder Militão,Brazil
+18395,Vinícius José Paixão de Oliveira Júnior,Vinícius Júnior,Brazil
+22600,Lucas Tolentino Coelho de Lima,Lucas Paquetá,Brazil
+25101,Weverton Pereira da Silva,Wéverton,Brazil
+25104,Rodrygo Silva de Goes,Rodrygo,Brazil
+25142,Bruno Guimarães Rodriguez Moura,Bruno Guimarães,Brazil
+25154,Éverton Augusto de Barros Ribeiro,Éverton Ribeiro,Brazil
+25305,Pedro Guilherme Abreu dos Santos,Pedro,Brazil
+25363,Antony Matheus dos Santos,Antony,Brazil
+29976,Gabriel Teodoro Martinelli Silva,Gabriel Martinelli,Brazil
+12326,Renato Steffen,Renato Steffen,Switzerland
+2995,Ángel Fabián Di María Hernández,Ángel Di María,Argentina
+3090,Nicolás Hernán Otamendi,Nicolás Otamendi,Argentina
+5503,Lionel Andrés Messi Cuccittini,Lionel Messi,Argentina
+5507,Nicolás Alejandro Tagliafico,Nicolás Tagliafico,Argentina
+5743,Paulo Bruno Exequiel Dybala,Paulo Dybala,Argentina
+6312,Franco Armani,Franco Armani,Argentina
+6377,Ángel Martín Correa,Ángel Correa,Argentina
+6694,Gerónimo Rulli,Gero Rulli,Argentina
+6909,Damián Emiliano Martínez,Emiliano Martínez,Argentina
+7006,Alejandro Darío Gómez,Papu Gómez,Argentina
+7161,Germán Alejandro Pezzella,Germán Pezzella,Argentina
+7797,Rodrigo Javier De Paul,Rodrigo De Paul,Argentina
+11456,Lautaro Javier Martínez,Lautaro Martínez,Argentina
+16308,Leandro Daniel Paredes,Leandro Paredes,Argentina
+19597,Marcos Javier Acuña,Marcos Acuña,Argentina
+20572,Cristian Gabriel Romero,Cristian Romero,Argentina
+21081,Juan Marcos Foyth,Juan Foyth,Argentina
+26404,Guido Rodríguez,Guido Rodríguez,Argentina
+27768,Lisandro Martínez,Lisandro Martínez,Argentina
+27886,Alexis Mac Allister,Alexis MacAllister,Argentina
+28263,Gonzalo Ariel Montiel,Gonzalo Montiel,Argentina
+28268,Exequiel Alejandro Palacios,Exequiel Palacios,Argentina
+28637,Thiago Ezequiel Almada,Thiago Almada,Argentina
+29201,Nahuel Molina Lucero,Nahuel Molina,Argentina
+29560,Julián Álvarez,Julián Álvarez,Argentina
+38718,Enzo Fernandez,Enzo Fernandez,Argentina
+5581,Joel Nathaniel Campbell Samuels,Joel Campbell,Costa Rica
+5582,Celso Borges Mora,Celso Borges,Costa Rica
+5592,Bryan Ruiz González,Bryan Ruiz,Costa Rica
+5595,Johan Alberto Venegas Ulloa,Johan Venegas,Costa Rica
+5597,Keylor Navas Gamboa,Keylor Navas,Costa Rica
+5598,Óscar Esau Duarte Gaitán,Óscar Duarte,Costa Rica
+5836,Bryan Oviedo,Bryan Oviedo,Costa Rica
+5839,Yeltsin Ignacio Tejeda Valverde,Yeltsin Tejeda,Costa Rica
+6328,Kendall Jamaal Waston Manley,Kendall Waston,Costa Rica
+15477,Ronald Alberto Matarrita Ulate,Ronald Matarrita,Costa Rica
+27163,Juan Pablo Vargas Campos,Juan Pablo Vargas,Costa Rica
+97291,Patrick Gilmar Sequeira Mejías,Patrick Gilmar Sequeira Mejías,Costa Rica
+108340,Brandon Aguilera Zamora,Brandon Aguilera,Costa Rica
+130185,Keysher Fuller Spence,Keysher Fuller Spence,Costa Rica
+130194,Esteban Alvarado Brown,Esteban Alvarado Brown,Costa Rica
+132271,Carlos Manuel Martínez Castro,Carlos Martínez,Costa Rica
+132296,Anthony Daniel Contreras Enríquez,Anthony Daniel Contreras Enríquez,Costa Rica
+132497,Gerson Torres Barrantes,Gerson Torres Barrantes,Costa Rica
+132728,Jewison Bennette,Jewison Bennette,Costa Rica
+132743,Douglas Andrey López Araya,Douglas Andrey López Araya,Costa Rica
+132756,Youstin Delfin Salas Gómez,Youstin Delfin Salas Gómez,Costa Rica
+132772,Daniel Alonso Chacón Salas,Daniel Alonso Chacón Salas,Costa Rica
+135271,Roan Roberto Wilson Gordon,Roan Roberto Wilson Gordon,Costa Rica
+184468,Álvaro José Zamora Mata,Álvaro José Zamora Mata,Costa Rica
+283799,Anthony William Hernández González,Anthony William Hernández González,Costa Rica
+5600,Francisco Javier Calvo Quesada,Francisco Calvo,Costa Rica
+3512,Marko Grujić,Marko Grujić,Serbia
+3831,Dušan Tadić,Dušan Tadić,Serbia
+4269,Aleksandar Mitrović,Aleksandar Mitrović,Serbia
+5589,Sergej Milinković-Savić,Sergej Milinković-Savić,Serbia
+5591,Filip Kostić,Filip Kostić,Serbia
+5603,Nikola Milenković,Nikola Milenković,Serbia
+5833,Nemanja Radonjić,Nemanja Radonjić,Serbia
+6318,Andrija Živković,Andrija Živković,Serbia
+6319,Luka Jović,Luka Jović,Serbia
+6321,Milos Veljkovic,Milos Veljkovic,Serbia
+6687,Saša Lukić,Saša Lukić,Serbia
+6698,Marko Dmitrović,Marko Dmitrović,Serbia
+6901,Nemanja Maksimović,Nemanja Maksimović,Serbia
+7117,Filip Đuričić,Filip Djuricic,Serbia
+7145,Darko Lazović,Darko Lazović,Serbia
+7993,Filip Mladenović,Filip Mladenović,Serbia
+10477,Stefan Mitrović,Stefan Mitrović,Serbia
+15731,Predrag Rajković,Predrag Rajković,Serbia
+16489,Nemanja Gudelj,Nemanja Gudelj,Serbia
+18015,Dušan Vlahović,Dušan Vlahović,Serbia
+18737,Srđan Babić,Srđan Babić,Serbia
+20600,Vanja Milinković Savić,Vanja Milinković Savić,Serbia
+24267,Uroš Račić,Uroš Račić,Serbia
+27719,Strahinja Pavlović,Strahinja Pavlović,Serbia
+30179,Ivan Ilić,Ivan Ilić,Serbia
+43666,Strahinja Eraković,Strahinja Eraković,Serbia
+3240,Mathew Ryan,Mat Ryan,Australia
+3281,Aaron Mooy,Aaron Mooy,Australia
+5479,Aziz Eraltay Behich,Aziz Behich,Australia
+5481,Mathew Leckie,Mathew Leckie,Australia
+5490,Jackson Irvine,Jackson Irvine,Australia
+8346,Craig Goodwin,Craig Goodwin,Australia
+8859,Ajdin Hrustic,Ajdin Hrustic,Australia
+9430,Jason Cummings,Jason Cummings,Australia
+9980,Jamie MacLaren,Jamie Maclaren,Australia
+15957,Miloš Degenek,Miloš Degenek,Australia
+16549,Danny Vuković,Danny Vuković,Australia
+22293,Harry Souttar,Harry Souttar,Australia
+22371,Bailey Wright,Bailey Wright,Australia
+24475,Awer Mabil,Awer Mabil,Australia
+28370,Fran Karačić,Fran Karačić,Australia
+33446,Thomas Deng,Thomas Deng,Australia
+33465,Joel King,Joel King,Australia
+33477,Riley McGree,Riley McGree,Australia
+33488,Keanu Baccus,Keanu Baccus,Australia
+33492,Mitchell Thomas Duke,Mitchell Duke,Australia
+33495,Kye Rowles,Kye Rowles,Australia
+33502,Cameron Peter Devlin,Cameron Peter Devlin,Australia
+33564,Andrew Redmayne,Andrew Redmayne,Australia
+33572,Nathaniel Atkinson,Nathaniel Atkinson,Australia
+36158,Marco Tilio,Marco Tilio,Australia
+227697,Garang Kuol,Garang Kuol,Australia
+4320,Neymar da Silva Santos Junior,Neymar,Brazil
+3083,Heung-Min Son,Son Heung-Min,Korea (South)
+3135,Chang-Hoon Kwon,Kwon Chang-Hoon,Korea (South)
+5604,Young-Gwon Kim,Kim Young-Gwon,Korea (South)
+5618,Woo-Young Jung,Jung Woo-Young,Korea (South)
+5619,Hyeon-Woo Jo,Hyeon-Woo Jo,Korea (South)
+5620,Hee-Chan Hwang,Hwang Hee-Chan,Korea (South)
+5623,Jae-Sung Lee,Lee Jae-Sung,Korea (South)
+5986,Chul Hong,Hong Chul,Korea (South)
+22067,Woo-Yeong Jeong,Jeong Woo-Yeong,Korea (South)
+22740,Kang-In Lee,Lee Kang-In,Korea (South)
+23264,Seung-Ho Paik,Paik Seung-Ho,Korea (South)
+23763,In-Beom Hwang,Hwang In-Beom,Korea (South)
+29966,Ui-Jo Hwang,Hwang Ui-jo,Korea (South)
+37641,Seung-Gyu Kim,Kim Seung-Gyu,Korea (South)
+40538,Jin-Su Kim,Kim Jin-Su,Korea (South)
+40542,Gue-Sung Cho,Cho Kyu-Sung,Korea (South)
+40550,Bum-Keun Song,Song Bum-Keun,Korea (South)
+40558,Jun-Ho Son,Son Jun-Ho,Korea (South)
+40564,Kyung-Won Kwon,Kwon Kyung-Won,Korea (South)
+40578,Tae-Hwan Kim,Kim Tae-Hwan,Korea (South)
+40664,Min-Kyu Song,Song Min-Kyu,Korea (South)
+40672,Moon-Hwan Kim,Kim Moon-Hwan,Korea (South)
+41495,Jong-Gyu Yoon,Yoon Jong-Gyu,Korea (South)
+41711,Sang-Ho Na,Na Sangho,Korea (South)
+43565,Min Jae Kim,Min Jae Kim,Korea (South)
+99479,Yu-Min Cho,Cho Yu-Min,Korea (South)
+4319,Edinson Roberto Cavani Gómez,Edinson Cavani,Uruguay
+5246,Luis Alberto Suárez Díaz,Luis Suárez,Uruguay
+5248,José Martín Cáceres Silva,Martín Cáceres,Uruguay
+5249,Diego Roberto Godín Leal,Diego Godín,Uruguay
+5255,Matías Vecino Falero,Matías Vecino,Uruguay
+5258,Giorgian Daniel De Arrascaeta Benedetti,Giorgian De Arrascaeta,Uruguay
+5259,José María Giménez de Vargas,José Giménez,Uruguay
+5260,Rodrigo Bentancur Colmán,Rodrigo Bentancur,Uruguay
+5264,Guillermo Varela Olivera,Guillermo Varela,Uruguay
+5266,Lucas Torreira Di Pascua,Lucas Torreira,Uruguay
+5267,Néstor Fernando Muslera Micol,Fernando Muslera,Uruguay
+6297,Maximiliano Gómez González,Maxi Gómez,Uruguay
+6300,Sebastián Coates Nión,Sebastián Coates,Uruguay
+6773,Federico Santiago Valverde Dipetta,Federico Valverde,Uruguay
+7104,Mathías Olivera Miramontes,Mathías Olivera,Uruguay
+26323,Carlos Sebastián Sosa Silva,Sebastián Sosa,Uruguay
+28729,Diego Nicolás De La Cruz Arcosa,Nicolás De La Cruz,Uruguay
+32478,Darwin Gabriel Núñez Ribeiro,Darwin Núñez,Uruguay
+33099,José Luis Rodríguez Bebanz,José Luis Rodríguez,Uruguay
+34476,Matías Nicolás Viña Susperreguy,Matías Viña,Uruguay
+36288,Facundo Pellistri Rebollo,Facundo Pellistri,Uruguay
+36659,Manuel Ugarte Ribeiro,Manuel Ugarte,Uruguay
+36666,Agustín Canobbio Graviz,Agustín Canobbio,Uruguay
+36710,Sergio Rochet Álvarez,Sergio Rochet,Uruguay
+44649,Facundo Daniel Torres Pérez,Facundo Torres,Uruguay
+51470,Riyadh Sharahili,Riyadh Sharahili,Saudi Arabia
+41092,Nuno Mendes,Nuno Mendes,Portugal
+5178,Salman Mohammed Al Faraj,Salman Al Faraj,Saudi Arabia
+5183,Yasir Gharsan Al Shahrani,Yasir Al Shahrani,Saudi Arabia
+5484,Lucas Hernández Pi,Lucas Hernandez,France

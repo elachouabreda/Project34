@@ -1,0 +1,15 @@
+# Raw StatsBomb JSONs (~192 MB) — re-downloadable via: node scripts/download_statsbomb.mjs
+data/raw/
+
+# Python & Node caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,65 @@
+matchId,matchDate,kickOff,competition,season,stage,stadium,referee,homeTeamId,homeTeamName,awayTeamId,awayTeamName,homeScore,awayScore
+3857276,2022-12-01,15:00:00.000,FIFA World Cup,2022,Group Stage,Al Thumama Stadium,Raphael Claus,1833,Canada,788,Morocco,1,2
+3857271,2022-11-21,13:00:00.000,FIFA World Cup,2022,Group Stage,Sheikh Khalifa International Stadium,Raphael Claus,768,England,797,Iran,6,2
+3857296,2022-12-01,15:00:00.000,FIFA World Cup,2022,Group Stage,Ahmad bin Ali Stadium,Anthony Taylor,785,Croatia,782,Belgium,0,0
+3857274,2022-11-25,16:00:00.000,FIFA World Cup,2022,Group Stage,Sheikh Khalifa International Stadium,Mustapha Ghorbal,941,Netherlands,3565,Ecuador,1,1
+3857255,2022-12-01,19:00:00.000,FIFA World Cup,2022,Group Stage,Sheikh Khalifa International Stadium,Victor Miguel de Freitas Gomes,778,Japan,772,Spain,2,1
+3857272,2022-11-25,19:00:00.000,FIFA World Cup,2022,Group Stage,Al Bayt Stadium,Jesús Valenzuela Sáez,768,England,1839,United States,0,0
+3857278,2022-11-29,19:00:00.000,FIFA World Cup,2022,Group Stage,Al Thumama Stadium,Antonio Miguel Mateu Lahoz,797,Iran,1839,United States,0,1
+3857277,2022-11-23,10:00:00.000,FIFA World Cup,2022,Group Stage,Al Bayt Stadium,Fernando Andrés Rapallini,788,Morocco,785,Croatia,0,0
+3857273,2022-11-25,10:00:00.000,FIFA World Cup,2022,Group Stage,Ahmad bin Ali Stadium,Mario Alberto Escobar Toca,907,Wales,797,Iran,0,2
+3857275,2022-11-30,15:00:00.000,FIFA World Cup,2022,Group Stage,Education City Stadium ,Matthew Conger,777,Tunisia,771,France,1,0
+3857261,2022-11-29,19:00:00.000,FIFA World Cup,2022,Group Stage,Ahmad bin Ali Stadium,Slavko Vinčić,907,Wales,768,England,0,3
+3857290,2022-11-24,10:00:00.000,FIFA World Cup,2022,Group Stage,Al Janoub Stadium   ,Facundo Tello Figueroa,773,Switzerland,2722,Cameroon,1,0
+3857298,2022-11-24,16:00:00.000,FIFA World Cup,2022,Group Stage,Stadium 974,Ismail Elfath,780,Portugal,4885,Ghana,3,2
+3857285,2022-11-21,16:00:00.000,FIFA World Cup,2022,Group Stage,Al Thumama Stadium,Wilton Pereira Sampaio,787,Senegal,941,Netherlands,0,2
+3857282,2022-11-21,19:00:00.000,FIFA World Cup,2022,Group Stage,Ahmad bin Ali Stadium,Abdulrahman Ibrahim Al Jassim,1839,United States,907,Wales,1,1
+3857297,2022-11-26,13:00:00.000,FIFA World Cup,2022,Group Stage,Education City Stadium ,Wilton Pereira Sampaio,789,Poland,799,Saudi Arabia,2,0
+3857294,2022-11-29,15:00:00.000,FIFA World Cup,2022,Group Stage,Al Bayt Stadium,Bakary Papa Gassama,941,Netherlands,3566,Qatar,2,0
+3857266,2022-11-26,16:00:00.000,FIFA World Cup,2022,Group Stage,Stadium 974,Szymon Marciniak,771,France,776,Denmark,2,1
+3857284,2022-11-23,13:00:00.000,FIFA World Cup,2022,Group Stage,Sheikh Khalifa International Stadium,Ivan Arcides Barton Cisneros,770,Germany,778,Japan,1,2
+3857254,2022-11-22,13:00:00.000,FIFA World Cup,2022,Group Stage,Education City Stadium ,César Arturo Ramos Palazuelos,776,Denmark,777,Tunisia,0,0
+3857265,2022-11-22,16:00:00.000,FIFA World Cup,2022,Group Stage,Stadium 974,Chris Beath,794,Mexico,789,Poland,0,0
+3857301,2022-11-25,13:00:00.000,FIFA World Cup,2022,Group Stage,Al Thumama Stadium,Antonio Miguel Mateu Lahoz,3566,Qatar,787,Senegal,1,3
+3857268,2022-11-23,19:00:00.000,FIFA World Cup,2022,Group Stage,Ahmad bin Ali Stadium,Janny Sikazwe,782,Belgium,1833,Canada,1,0
+3857269,2022-11-28,16:00:00.000,FIFA World Cup,2022,Group Stage,Stadium 974,Ivan Arcides Barton Cisneros,781,Brazil,773,Switzerland,1,0
+3869321,2022-12-09,19:00:00.000,FIFA World Cup,2022,Quarter-finals,Lusail Stadium,Antonio Miguel Mateu Lahoz,941,Netherlands,779,Argentina,2,2
+3857292,2022-12-01,19:00:00.000,FIFA World Cup,2022,Group Stage,Al Bayt Stadium,Stéphanie Frappart,795,Costa Rica,770,Germany,2,4
+3857295,2022-11-27,10:00:00.000,FIFA World Cup,2022,Group Stage,Ahmad bin Ali Stadium,Michael Oliver,778,Japan,795,Costa Rica,0,1
+3869685,2022-12-18,17:00:00.000,FIFA World Cup,2022,Final,Lusail Stadium,Szymon Marciniak,779,Argentina,771,France,3,3
+3869684,2022-12-17,17:00:00.000,FIFA World Cup,2022,3rd Place Final,Sheikh Khalifa International Stadium,Abdulrahman Ibrahim Al Jassim,785,Croatia,788,Morocco,2,1
+3857256,2022-12-02,19:00:00.000,FIFA World Cup,2022,Group Stage,Stadium 974,Fernando Andrés Rapallini,786,Serbia,773,Switzerland,2,3
+3869151,2022-12-03,21:00:00.000,FIFA World Cup,2022,Round of 16,Ahmad bin Ali Stadium,Szymon Marciniak,779,Argentina,792,Australia,2,1
+3857257,2022-11-30,15:00:00.000,FIFA World Cup,2022,Group Stage,Al Janoub Stadium   ,Mustapha Ghorbal,792,Australia,776,Denmark,1,0
+3857258,2022-11-24,19:00:00.000,FIFA World Cup,2022,Group Stage,Lusail Stadium,Alireza Faghani,781,Brazil,786,Serbia,2,0
+3857288,2022-11-26,10:00:00.000,FIFA World Cup,2022,Group Stage,Al Janoub Stadium   ,Daniel Siebert,777,Tunisia,792,Australia,0,1
+3857267,2022-11-29,15:00:00.000,FIFA World Cup,2022,Group Stage,Sheikh Khalifa International Stadium,Clément Turpin,3565,Ecuador,787,Senegal,1,2
+3857287,2022-11-24,13:00:00.000,FIFA World Cup,2022,Group Stage,Education City Stadium ,Clément Turpin,783,Uruguay,791,South Korea,0,0
+3869486,2022-12-10,17:00:00.000,FIFA World Cup,2022,Quarter-finals,Al Thumama Stadium,Facundo Tello Figueroa,788,Morocco,780,Portugal,1,0
+3857260,2022-11-30,19:00:00.000,FIFA World Cup,2022,Group Stage,Lusail Stadium,Michael Oliver,799,Saudi Arabia,794,Mexico,1,2
+3857264,2022-11-30,19:00:00.000,FIFA World Cup,2022,Group Stage,Stadium 974,Danny Desmond Makkelie,789,Poland,779,Argentina,0,2
+3857289,2022-11-26,19:00:00.000,FIFA World Cup,2022,Group Stage,Lusail Stadium,Daniele Orsato,779,Argentina,794,Mexico,2,0
+3869254,2022-12-06,21:00:00.000,FIFA World Cup,2022,Round of 16,Lusail Stadium,César Arturo Ramos Palazuelos,780,Portugal,773,Switzerland,6,1
+3869118,2022-12-04,21:00:00.000,FIFA World Cup,2022,Round of 16,Al Bayt Stadium,Ivan Arcides Barton Cisneros,768,England,787,Senegal,3,0
+3869519,2022-12-13,21:00:00.000,FIFA World Cup,2022,Semi-finals,Lusail Stadium,Daniele Orsato,779,Argentina,785,Croatia,3,0
+3869354,2022-12-10,21:00:00.000,FIFA World Cup,2022,Quarter-finals,Al Bayt Stadium,Wilton Pereira Sampaio,768,England,771,France,1,2
+3869552,2022-12-14,21:00:00.000,FIFA World Cup,2022,Semi-finals,Al Bayt Stadium,César Arturo Ramos Palazuelos,771,France,788,Morocco,2,0
+3869420,2022-12-09,17:00:00.000,FIFA World Cup,2022,Quarter-finals,Education City Stadium ,Michael Oliver,785,Croatia,781,Brazil,1,1
+3869220,2022-12-06,17:00:00.000,FIFA World Cup,2022,Round of 16,Education City Stadium ,Fernando Andrés Rapallini,788,Morocco,772,Spain,0,0
+3869219,2022-12-05,17:00:00.000,FIFA World Cup,2022,Round of 16,Al Janoub Stadium   ,Ismail Elfath,778,Japan,785,Croatia,1,1
+3869253,2022-12-05,21:00:00.000,FIFA World Cup,2022,Round of 16,Stadium 974,Clément Turpin,781,Brazil,791,South Korea,4,1
+3869152,2022-12-04,17:00:00.000,FIFA World Cup,2022,Round of 16,Al Thumama Stadium,Jesús Valenzuela Sáez,771,France,789,Poland,3,1
+3869117,2022-12-03,17:00:00.000,FIFA World Cup,2022,Round of 16,Sheikh Khalifa International Stadium,Wilton Pereira Sampaio,941,Netherlands,1839,United States,3,1
+3857270,2022-11-28,19:00:00.000,FIFA World Cup,2022,Group Stage,Lusail Stadium,Alireza Faghani,780,Portugal,783,Uruguay,2,0
+3857263,2022-11-27,19:00:00.000,FIFA World Cup,2022,Group Stage,Al Bayt Stadium,Danny Desmond Makkelie,772,Spain,770,Germany,1,1
+3857259,2022-11-28,10:00:00.000,FIFA World Cup,2022,Group Stage,Al Janoub Stadium   ,Mohamed Abdulla Hassan Mohd,2722,Cameroon,786,Serbia,3,3
+3857283,2022-11-27,13:00:00.000,FIFA World Cup,2022,Group Stage,Al Thumama Stadium,César Arturo Ramos Palazuelos,782,Belgium,788,Morocco,0,2
+3857286,2022-11-20,16:00:00.000,FIFA World Cup,2022,Group Stage,Al Bayt Stadium,Daniele Orsato,3566,Qatar,3565,Ecuador,0,2
+3857300,2022-11-22,10:00:00.000,FIFA World Cup,2022,Group Stage,Lusail Stadium,Slavko Vinčić,779,Argentina,799,Saudi Arabia,1,2
+3857299,2022-11-28,13:00:00.000,FIFA World Cup,2022,Group Stage,Education City Stadium ,Anthony Taylor,791,South Korea,4885,Ghana,2,3
+3857293,2022-12-02,15:00:00.000,FIFA World Cup,2022,Group Stage,Al Janoub Stadium   ,Daniel Siebert,4885,Ghana,783,Uruguay,0,2
+3857291,2022-11-23,16:00:00.000,FIFA World Cup,2022,Group Stage,Al Thumama Stadium,,772,Spain,795,Costa Rica,7,0
+3857281,2022-11-27,16:00:00.000,FIFA World Cup,2022,Group Stage,Sheikh Khalifa International Stadium,Andrés Matonte,785,Croatia,1833,Canada,4,1
+3857280,2022-12-02,19:00:00.000,FIFA World Cup,2022,Group Stage,Lusail Stadium,Ismail Elfath,2722,Cameroon,781,Brazil,1,0
+3857279,2022-11-22,19:00:00.000,FIFA World Cup,2022,Group Stage,Al Janoub Stadium   ,Victor Miguel de Freitas Gomes,771,France,792,Australia,4,1
+3857262,2022-12-02,15:00:00.000,FIFA World Cup,2022,Group Stage,Education City Stadium ,Facundo Tello Figueroa,791,South Korea,780,Portugal,2,1

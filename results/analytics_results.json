@@ -1,0 +1,2011 @@
+{
+  "keyMatches": {
+    "argentinaFinal": {
+      "matchId": 3869685,
+      "stage": "Final",
+      "scoreline": "Argentina 3-3 France",
+      "team": "Argentina",
+      "totalPasses": 560,
+      "starterTopology": {
+        "V": 11,
+        "E": 82,
+        "totalPasses": 465,
+        "density": 0.7455,
+        "centralisation": 0.406
+      },
+      "topPlaymakers": [
+        {
+          "mpId": "3869685_38718",
+          "playerName": "Enzo Fernandez",
+          "position": "Center Defensive Midfield",
+          "isStarter": true,
+          "avgX": 53.43,
+          "avgY": 43.4,
+          "inDeg": 15,
+          "outDeg": 13,
+          "wInDeg": 84,
+          "wOutDeg": 79,
+          "wTotalDeg": 163,
+          "betweenness": 0.3542,
+          "closeness": 5.5788,
+          "pctTeamFlow": 29.11
+        },
+        {
+          "mpId": "3869685_3090",
+          "playerName": "Nicolás Otamendi",
+          "position": "Left Center Back",
+          "isStarter": true,
+          "avgX": 38.28,
+          "avgY": 24.7,
+          "inDeg": 12,
+          "outDeg": 12,
+          "wInDeg": 60,
+          "wOutDeg": 69,
+          "wTotalDeg": 129,
+          "betweenness": 0.3625,
+          "closeness": 6.2112,
+          "pctTeamFlow": 23.04
+        },
+        {
+          "mpId": "3869685_7797",
+          "playerName": "Rodrigo De Paul",
+          "position": "Right Center Midfield",
+          "isStarter": true,
+          "avgX": 59.36,
+          "avgY": 60.93,
+          "inDeg": 8,
+          "outDeg": 9,
+          "wInDeg": 66,
+          "wOutDeg": 57,
+          "wTotalDeg": 123,
+          "betweenness": 0.1354,
+          "closeness": 4.929,
+          "pctTeamFlow": 21.96
+        },
+        {
+          "mpId": "3869685_5503",
+          "playerName": "Lionel Messi",
+          "position": "Right Wing",
+          "isStarter": true,
+          "avgX": 76.14,
+          "avgY": 51.58,
+          "inDeg": 11,
+          "outDeg": 11,
+          "wInDeg": 60,
+          "wOutDeg": 49,
+          "wTotalDeg": 109,
+          "betweenness": 0.0771,
+          "closeness": 4.2468,
+          "pctTeamFlow": 19.46
+        },
+        {
+          "mpId": "3869685_20572",
+          "playerName": "Cristian Romero",
+          "position": "Right Center Back",
+          "isStarter": true,
+          "avgX": 33.39,
+          "avgY": 51.94,
+          "inDeg": 7,
+          "outDeg": 11,
+          "wInDeg": 44,
+          "wOutDeg": 60,
+          "wTotalDeg": 104,
+          "betweenness": 0.025,
+          "closeness": 5.3466,
+          "pctTeamFlow": 18.57
+        },
+        {
+          "mpId": "3869685_27886",
+          "playerName": "Alexis MacAllister",
+          "position": "Left Center Midfield",
+          "isStarter": true,
+          "avgX": 65.76,
+          "avgY": 24.59,
+          "inDeg": 10,
+          "outDeg": 10,
+          "wInDeg": 46,
+          "wOutDeg": 45,
+          "wTotalDeg": 91,
+          "betweenness": 0.1229,
+          "closeness": 4.5486,
+          "pctTeamFlow": 16.25
+        },
+        {
+          "mpId": "3869685_5507",
+          "playerName": "Nicolás Tagliafico",
+          "position": "Left Back",
+          "isStarter": true,
+          "avgX": 56.68,
+          "avgY": 10.52,
+          "inDeg": 7,
+          "outDeg": 6,
+          "wInDeg": 32,
+          "wOutDeg": 44,
+          "wTotalDeg": 76,
+          "betweenness": 0.1125,
+          "closeness": 4.7559,
+          "pctTeamFlow": 13.57
+        },
+        {
+          "mpId": "3869685_29201",
+          "playerName": "Nahuel Molina",
+          "position": "Right Back",
+          "isStarter": true,
+          "avgX": 53.23,
+          "avgY": 70.86,
+          "inDeg": 8,
+          "outDeg": 8,
+          "wInDeg": 33,
+          "wOutDeg": 39,
+          "wTotalDeg": 72,
+          "betweenness": 0,
+          "closeness": 4.2345,
+          "pctTeamFlow": 12.86
+        },
+        {
+          "mpId": "3869685_2995",
+          "playerName": "Ángel Di María",
+          "position": "Left Wing",
+          "isStarter": true,
+          "avgX": 79.54,
+          "avgY": 13.13,
+          "inDeg": 8,
+          "outDeg": 8,
+          "wInDeg": 31,
+          "wOutDeg": 25,
+          "wTotalDeg": 56,
+          "betweenness": 0,
+          "closeness": 2.5012,
+          "pctTeamFlow": 10
+        },
+        {
+          "mpId": "3869685_29560",
+          "playerName": "Julián Álvarez",
+          "position": "Center Forward",
+          "isStarter": true,
+          "avgX": 76.2,
+          "avgY": 40.26,
+          "inDeg": 9,
+          "outDeg": 8,
+          "wInDeg": 28,
+          "wOutDeg": 26,
+          "wTotalDeg": 54,
+          "betweenness": 0,
+          "closeness": 2.9596,
+          "pctTeamFlow": 9.64
+        },
+        {
+          "mpId": "3869685_19597",
+          "playerName": "Marcos Acuña",
+          "position": "Left Wing",
+          "isStarter": false,
+          "avgX": 77.39,
+          "avgY": 10.54,
+          "inDeg": 11,
+          "outDeg": 9,
+          "wInDeg": 27,
+          "wOutDeg": 19,
+          "wTotalDeg": 46,
+          "betweenness": 0.0625,
+          "closeness": 2.5573,
+          "pctTeamFlow": 8.21
+        }
+      ]
+    },
+    "franceFinal": {
+      "matchId": 3869685,
+      "stage": "Final",
+      "scoreline": "Argentina 3-3 France",
+      "team": "France",
+      "totalPasses": 434,
+      "starterTopology": {
+        "V": 11,
+        "E": 82,
+        "totalPasses": 316,
+        "density": 0.7455,
+        "centralisation": 0.468
+      },
+      "topPlaymakers": [
+        {
+          "mpId": "3869685_5485",
+          "playerName": "Raphaël Varane",
+          "position": "Right Center Back",
+          "isStarter": true,
+          "avgX": 43.25,
+          "avgY": 50.27,
+          "inDeg": 11,
+          "outDeg": 12,
+          "wInDeg": 51,
+          "wOutDeg": 55,
+          "wTotalDeg": 106,
+          "betweenness": 0.3058,
+          "closeness": 4.6466,
+          "pctTeamFlow": 24.42
+        },
+        {
+          "mpId": "3869685_8519",
+          "playerName": "Dayotchanculle Upamecano",
+          "position": "Left Center Back",
+          "isStarter": true,
+          "avgX": 44.56,
+          "avgY": 26.2,
+          "inDeg": 10,
+          "outDeg": 12,
+          "wInDeg": 55,
+          "wOutDeg": 51,
+          "wTotalDeg": 106,
+          "betweenness": 0.1912,
+          "closeness": 4.1992,
+          "pctTeamFlow": 24.42
+        },
+        {
+          "mpId": "3869685_10481",
+          "playerName": "Aurélien Tchouaméni",
+          "position": "Right Defensive Midfield",
+          "isStarter": true,
+          "avgX": 59.88,
+          "avgY": 39.11,
+          "inDeg": 12,
+          "outDeg": 13,
+          "wInDeg": 44,
+          "wOutDeg": 56,
+          "wTotalDeg": 100,
+          "betweenness": 0.1985,
+          "closeness": 4.0741,
+          "pctTeamFlow": 23.04
+        },
+        {
+          "mpId": "3869685_4445",
+          "playerName": "Jules Koundé",
+          "position": "Right Back",
+          "isStarter": true,
+          "avgX": 51.27,
+          "avgY": 67.52,
+          "inDeg": 14,
+          "outDeg": 12,
+          "wInDeg": 47,
+          "wOutDeg": 52,
+          "wTotalDeg": 99,
+          "betweenness": 0.3009,
+          "closeness": 4.343,
+          "pctTeamFlow": 22.81
+        },
+        {
+          "mpId": "3869685_3026",
+          "playerName": "Adrien Rabiot",
+          "position": "Left Defensive Midfield",
+          "isStarter": true,
+          "avgX": 62.05,
+          "avgY": 26.54,
+          "inDeg": 14,
+          "outDeg": 12,
+          "wInDeg": 39,
+          "wOutDeg": 43,
+          "wTotalDeg": 82,
+          "betweenness": 0.0631,
+          "closeness": 3.268,
+          "pctTeamFlow": 18.89
+        },
+        {
+          "mpId": "3869685_6704",
+          "playerName": "Theo Hernández",
+          "position": "Left Back",
+          "isStarter": true,
+          "avgX": 62.38,
+          "avgY": 8.02,
+          "inDeg": 9,
+          "outDeg": 10,
+          "wInDeg": 37,
+          "wOutDeg": 38,
+          "wTotalDeg": 75,
+          "betweenness": 0.1115,
+          "closeness": 3.3447,
+          "pctTeamFlow": 17.28
+        },
+        {
+          "mpId": "3869685_3009",
+          "playerName": "Kylian Mbappé",
+          "position": "Left Wing",
+          "isStarter": true,
+          "avgX": 83.52,
+          "avgY": 18.16,
+          "inDeg": 10,
+          "outDeg": 9,
+          "wInDeg": 29,
+          "wOutDeg": 19,
+          "wTotalDeg": 48,
+          "betweenness": 0,
+          "closeness": 1.9713,
+          "pctTeamFlow": 11.06
+        },
+        {
+          "mpId": "3869685_5487",
+          "playerName": "Antoine Griezmann",
+          "position": "Center Attacking Midfield",
+          "isStarter": true,
+          "avgX": 63.97,
+          "avgY": 43.86,
+          "inDeg": 11,
+          "outDeg": 9,
+          "wInDeg": 23,
+          "wOutDeg": 21,
+          "wTotalDeg": 44,
+          "betweenness": 0.0551,
+          "closeness": 2.1909,
+          "pctTeamFlow": 10.14
+        },
+        {
+          "mpId": "3869685_2972",
+          "playerName": "Marcus Thuram",
+          "position": "Center Forward",
+          "isStarter": false,
+          "avgX": 68.99,
+          "avgY": 17.09,
+          "inDeg": 9,
+          "outDeg": 10,
+          "wInDeg": 23,
+          "wOutDeg": 15,
+          "wTotalDeg": 38,
+          "betweenness": 0,
+          "closeness": 1.3524,
+          "pctTeamFlow": 8.76
+        },
+        {
+          "mpId": "3869685_3099",
+          "playerName": "Hugo Lloris",
+          "position": "Goalkeeper",
+          "isStarter": true,
+          "avgX": 10.59,
+          "avgY": 38.82,
+          "inDeg": 5,
+          "outDeg": 11,
+          "wInDeg": 15,
+          "wOutDeg": 23,
+          "wTotalDeg": 38,
+          "betweenness": 0.0515,
+          "closeness": 2.2459,
+          "pctTeamFlow": 8.76
+        },
+        {
+          "mpId": "3869685_24778",
+          "playerName": "Eduardo Camavinga",
+          "position": "Left Back",
+          "isStarter": false,
+          "avgX": 49.18,
+          "avgY": 11.89,
+          "inDeg": 7,
+          "outDeg": 9,
+          "wInDeg": 15,
+          "wOutDeg": 21,
+          "wTotalDeg": 36,
+          "betweenness": 0.0165,
+          "closeness": 2.7557,
+          "pctTeamFlow": 8.29
+        }
+      ]
+    },
+    "moroccoVsSpain": {
+      "matchId": 3869220,
+      "stage": "Round of 16",
+      "scoreline": "Morocco 0-0 Spain",
+      "team": "Morocco",
+      "totalPasses": 250,
+      "starterTopology": {
+        "V": 11,
+        "E": 73,
+        "totalPasses": 214,
+        "density": 0.6636,
+        "centralisation": 0.5056
+      },
+      "topPlaymakers": [
+        {
+          "mpId": "3869220_46258",
+          "playerName": "Azzedine Ounahi",
+          "position": "Right Center Midfield",
+          "isStarter": true,
+          "avgX": 52.66,
+          "avgY": 58.78,
+          "inDeg": 8,
+          "outDeg": 9,
+          "wInDeg": 38,
+          "wOutDeg": 34,
+          "wTotalDeg": 72,
+          "betweenness": 0.2347,
+          "closeness": 2.7906,
+          "pctTeamFlow": 28.8
+        },
+        {
+          "mpId": "3869220_5245",
+          "playerName": "Achraf Hakimi",
+          "position": "Right Back",
+          "isStarter": true,
+          "avgX": 49.72,
+          "avgY": 68.39,
+          "inDeg": 6,
+          "outDeg": 9,
+          "wInDeg": 30,
+          "wOutDeg": 38,
+          "wTotalDeg": 68,
+          "betweenness": 0.1833,
+          "closeness": 3.0094,
+          "pctTeamFlow": 27.2
+        },
+        {
+          "mpId": "3869220_5237",
+          "playerName": "Hakim Ziyech",
+          "position": "Right Wing",
+          "isStarter": true,
+          "avgX": 58.55,
+          "avgY": 67.73,
+          "inDeg": 10,
+          "outDeg": 9,
+          "wInDeg": 32,
+          "wOutDeg": 26,
+          "wTotalDeg": 58,
+          "betweenness": 0.05,
+          "closeness": 2.4474,
+          "pctTeamFlow": 23.2
+        },
+        {
+          "mpId": "3869220_5234",
+          "playerName": "Sofyan Amrabat",
+          "position": "Center Defensive Midfield",
+          "isStarter": true,
+          "avgX": 43.31,
+          "avgY": 43.73,
+          "inDeg": 8,
+          "outDeg": 13,
+          "wInDeg": 22,
+          "wOutDeg": 28,
+          "wTotalDeg": 50,
+          "betweenness": 0.2014,
+          "closeness": 2.1253,
+          "pctTeamFlow": 20
+        },
+        {
+          "mpId": "3869220_5219",
+          "playerName": "Romain Saïss",
+          "position": "Left Center Back",
+          "isStarter": true,
+          "avgX": 29.35,
+          "avgY": 28.48,
+          "inDeg": 8,
+          "outDeg": 10,
+          "wInDeg": 15,
+          "wOutDeg": 23,
+          "wTotalDeg": 38,
+          "betweenness": 0.1708,
+          "closeness": 2.281,
+          "pctTeamFlow": 15.2
+        },
+        {
+          "mpId": "3869220_6785",
+          "playerName": "Yassine Bounou",
+          "position": "Goalkeeper",
+          "isStarter": true,
+          "avgX": 7.98,
+          "avgY": 39.79,
+          "inDeg": 6,
+          "outDeg": 8,
+          "wInDeg": 18,
+          "wOutDeg": 19,
+          "wTotalDeg": 37,
+          "betweenness": 0.1583,
+          "closeness": 1.8614,
+          "pctTeamFlow": 14.8
+        },
+        {
+          "mpId": "3869220_12149",
+          "playerName": "Nayef Aguerd",
+          "position": "Right Center Back",
+          "isStarter": true,
+          "avgX": 32.82,
+          "avgY": 54.64,
+          "inDeg": 6,
+          "outDeg": 7,
+          "wInDeg": 16,
+          "wOutDeg": 19,
+          "wTotalDeg": 35,
+          "betweenness": 0.1125,
+          "closeness": 2.1851,
+          "pctTeamFlow": 14
+        },
+        {
+          "mpId": "3869220_15890",
+          "playerName": "Noussair Mazraoui",
+          "position": "Left Back",
+          "isStarter": true,
+          "avgX": 42.29,
+          "avgY": 13.28,
+          "inDeg": 8,
+          "outDeg": 9,
+          "wInDeg": 15,
+          "wOutDeg": 20,
+          "wTotalDeg": 35,
+          "betweenness": 0.0583,
+          "closeness": 1.7094,
+          "pctTeamFlow": 14
+        },
+        {
+          "mpId": "3869220_3625",
+          "playerName": "Sofiane Boufal",
+          "position": "Left Wing",
+          "isStarter": true,
+          "avgX": 66.52,
+          "avgY": 12.82,
+          "inDeg": 7,
+          "outDeg": 5,
+          "wInDeg": 16,
+          "wOutDeg": 8,
+          "wTotalDeg": 24,
+          "betweenness": 0.0042,
+          "closeness": 1.1838,
+          "pctTeamFlow": 9.6
+        },
+        {
+          "mpId": "3869220_6301",
+          "playerName": "Youssef En-Nesyri",
+          "position": "Center Forward",
+          "isStarter": true,
+          "avgX": 63.06,
+          "avgY": 28.5,
+          "inDeg": 5,
+          "outDeg": 5,
+          "wInDeg": 10,
+          "wOutDeg": 8,
+          "wTotalDeg": 18,
+          "betweenness": 0,
+          "closeness": 1.3533,
+          "pctTeamFlow": 7.2
+        },
+        {
+          "mpId": "3869220_149714",
+          "playerName": "Abde Ezzalzouli",
+          "position": "Left Wing",
+          "isStarter": false,
+          "avgX": 52.08,
+          "avgY": 18.79,
+          "inDeg": 8,
+          "outDeg": 3,
+          "wInDeg": 10,
+          "wOutDeg": 7,
+          "wTotalDeg": 17,
+          "betweenness": 0.0542,
+          "closeness": 1.2338,
+          "pctTeamFlow": 6.8
+        }
+      ]
+    },
+    "spainVsMorocco": {
+      "matchId": 3869220,
+      "stage": "Round of 16",
+      "scoreline": "Morocco 0-0 Spain",
+      "team": "Spain",
+      "totalPasses": 960,
+      "starterTopology": {
+        "V": 11,
+        "E": 86,
+        "totalPasses": 805,
+        "density": 0.7818,
+        "centralisation": 0.6478
+      },
+      "topPlaymakers": [
+        {
+          "mpId": "3869220_6765",
+          "playerName": "Rodri",
+          "position": "Right Center Back",
+          "isStarter": true,
+          "avgX": 56.64,
+          "avgY": 50.34,
+          "inDeg": 12,
+          "outDeg": 16,
+          "wInDeg": 190,
+          "wOutDeg": 204,
+          "wTotalDeg": 394,
+          "betweenness": 0.5979,
+          "closeness": 15.9635,
+          "pctTeamFlow": 41.04
+        },
+        {
+          "mpId": "3869220_4353",
+          "playerName": "Aymeric Laporte",
+          "position": "Left Center Back",
+          "isStarter": true,
+          "avgX": 54.13,
+          "avgY": 29.7,
+          "inDeg": 12,
+          "outDeg": 11,
+          "wInDeg": 167,
+          "wOutDeg": 172,
+          "wTotalDeg": 339,
+          "betweenness": 0.2542,
+          "closeness": 16.1176,
+          "pctTeamFlow": 35.31
+        },
+        {
+          "mpId": "3869220_30486",
+          "playerName": "Pedri",
+          "position": "Left Center Midfield",
+          "isStarter": true,
+          "avgX": 69.02,
+          "avgY": 27.29,
+          "inDeg": 13,
+          "outDeg": 13,
+          "wInDeg": 134,
+          "wOutDeg": 135,
+          "wTotalDeg": 269,
+          "betweenness": 0.3458,
+          "closeness": 11.5858,
+          "pctTeamFlow": 28.02
+        },
+        {
+          "mpId": "3869220_5211",
+          "playerName": "Jordi Alba",
+          "position": "Left Back",
+          "isStarter": true,
+          "avgX": 68.54,
+          "avgY": 13.1,
+          "inDeg": 10,
+          "outDeg": 10,
+          "wInDeg": 96,
+          "wOutDeg": 99,
+          "wTotalDeg": 195,
+          "betweenness": 0.1708,
+          "closeness": 9.3033,
+          "pctTeamFlow": 20.31
+        },
+        {
+          "mpId": "3869220_6840",
+          "playerName": "Marcos Llorente",
+          "position": "Right Back",
+          "isStarter": true,
+          "avgX": 67.04,
+          "avgY": 66.59,
+          "inDeg": 10,
+          "outDeg": 13,
+          "wInDeg": 76,
+          "wOutDeg": 94,
+          "wTotalDeg": 170,
+          "betweenness": 0.225,
+          "closeness": 9.8639,
+          "pctTeamFlow": 17.71
+        },
+        {
+          "mpId": "3869220_5203",
+          "playerName": "Sergio Busquets",
+          "position": "Center Defensive Midfield",
+          "isStarter": true,
+          "avgX": 66.16,
+          "avgY": 43.53,
+          "inDeg": 10,
+          "outDeg": 16,
+          "wInDeg": 64,
+          "wOutDeg": 67,
+          "wTotalDeg": 131,
+          "betweenness": 0.1062,
+          "closeness": 6.388,
+          "pctTeamFlow": 13.65
+        },
+        {
+          "mpId": "3869220_16532",
+          "playerName": "Daniel Olmo",
+          "position": "Left Wing",
+          "isStarter": true,
+          "avgX": 83.23,
+          "avgY": 15.81,
+          "inDeg": 8,
+          "outDeg": 9,
+          "wInDeg": 40,
+          "wOutDeg": 32,
+          "wTotalDeg": 72,
+          "betweenness": 0.0625,
+          "closeness": 4.2659,
+          "pctTeamFlow": 7.5
+        },
+        {
+          "mpId": "3869220_6583",
+          "playerName": "Carlos Soler",
+          "position": "Left Center Midfield",
+          "isStarter": false,
+          "avgX": 80.48,
+          "avgY": 56.05,
+          "inDeg": 10,
+          "outDeg": 9,
+          "wInDeg": 36,
+          "wOutDeg": 35,
+          "wTotalDeg": 71,
+          "betweenness": 0.0042,
+          "closeness": 4.9193,
+          "pctTeamFlow": 7.4
+        },
+        {
+          "mpId": "3869220_6748",
+          "playerName": "Ferrán Torres",
+          "position": "Right Wing",
+          "isStarter": true,
+          "avgX": 86.11,
+          "avgY": 69.76,
+          "inDeg": 8,
+          "outDeg": 7,
+          "wInDeg": 33,
+          "wOutDeg": 19,
+          "wTotalDeg": 52,
+          "betweenness": 0,
+          "closeness": 3.7509,
+          "pctTeamFlow": 5.42
+        },
+        {
+          "mpId": "3869220_11748",
+          "playerName": "Unai Simón",
+          "position": "Goalkeeper",
+          "isStarter": true,
+          "avgX": 12.4,
+          "avgY": 40.5,
+          "inDeg": 5,
+          "outDeg": 7,
+          "wInDeg": 15,
+          "wOutDeg": 31,
+          "wTotalDeg": 46,
+          "betweenness": 0,
+          "closeness": 6.5557,
+          "pctTeamFlow": 4.79
+        },
+        {
+          "mpId": "3869220_133353",
+          "playerName": "Gavi",
+          "position": "Right Center Midfield",
+          "isStarter": true,
+          "avgX": 74.71,
+          "avgY": 38.69,
+          "inDeg": 8,
+          "outDeg": 7,
+          "wInDeg": 27,
+          "wOutDeg": 18,
+          "wTotalDeg": 45,
+          "betweenness": 0,
+          "closeness": 2.9073,
+          "pctTeamFlow": 4.69
+        }
+      ]
+    },
+    "moroccoVsPortugal": {
+      "matchId": 3869486,
+      "stage": "Quarter-finals",
+      "scoreline": "Morocco 1-0 Portugal",
+      "team": "Morocco",
+      "totalPasses": 184,
+      "starterTopology": {
+        "V": 11,
+        "E": 71,
+        "totalPasses": 168,
+        "density": 0.6455,
+        "centralisation": 0.4538
+      },
+      "topPlaymakers": [
+        {
+          "mpId": "3869486_5245",
+          "playerName": "Achraf Hakimi",
+          "position": "Right Back",
+          "isStarter": true,
+          "avgX": 38.94,
+          "avgY": 68.43,
+          "inDeg": 7,
+          "outDeg": 10,
+          "wInDeg": 26,
+          "wOutDeg": 28,
+          "wTotalDeg": 54,
+          "betweenness": 0.2524,
+          "closeness": 2.2971,
+          "pctTeamFlow": 29.35
+        },
+        {
+          "mpId": "3869486_46258",
+          "playerName": "Azzedine Ounahi",
+          "position": "Right Center Midfield",
+          "isStarter": true,
+          "avgX": 49.11,
+          "avgY": 48.51,
+          "inDeg": 8,
+          "outDeg": 7,
+          "wInDeg": 24,
+          "wOutDeg": 20,
+          "wTotalDeg": 44,
+          "betweenness": 0.2167,
+          "closeness": 2.1162,
+          "pctTeamFlow": 23.91
+        },
+        {
+          "mpId": "3869486_5237",
+          "playerName": "Hakim Ziyech",
+          "position": "Right Midfield",
+          "isStarter": true,
+          "avgX": 51.17,
+          "avgY": 67.85,
+          "inDeg": 6,
+          "outDeg": 7,
+          "wInDeg": 25,
+          "wOutDeg": 17,
+          "wTotalDeg": 42,
+          "betweenness": 0.1167,
+          "closeness": 1.5844,
+          "pctTeamFlow": 22.83
+        },
+        {
+          "mpId": "3869486_3625",
+          "playerName": "Sofiane Boufal",
+          "position": "Left Midfield",
+          "isStarter": true,
+          "avgX": 52.52,
+          "avgY": 20.2,
+          "inDeg": 9,
+          "outDeg": 7,
+          "wInDeg": 19,
+          "wOutDeg": 17,
+          "wTotalDeg": 36,
+          "betweenness": 0.1548,
+          "closeness": 1.9017,
+          "pctTeamFlow": 19.57
+        },
+        {
+          "mpId": "3869486_6785",
+          "playerName": "Yassine Bounou",
+          "position": "Goalkeeper",
+          "isStarter": true,
+          "avgX": 7.89,
+          "avgY": 41.33,
+          "inDeg": 7,
+          "outDeg": 11,
+          "wInDeg": 11,
+          "wOutDeg": 24,
+          "wTotalDeg": 35,
+          "betweenness": 0.119,
+          "closeness": 1.9682,
+          "pctTeamFlow": 19.02
+        },
+        {
+          "mpId": "3869486_7459",
+          "playerName": "Jawad El Yamiq",
+          "position": "Right Center Back",
+          "isStarter": true,
+          "avgX": 24.55,
+          "avgY": 54.42,
+          "inDeg": 6,
+          "outDeg": 7,
+          "wInDeg": 13,
+          "wOutDeg": 18,
+          "wTotalDeg": 31,
+          "betweenness": 0.0167,
+          "closeness": 1.867,
+          "pctTeamFlow": 16.85
+        },
+        {
+          "mpId": "3869486_31295",
+          "playerName": "Yahia Attiyat allah",
+          "position": "Left Back",
+          "isStarter": true,
+          "avgX": 36.8,
+          "avgY": 12.07,
+          "inDeg": 8,
+          "outDeg": 6,
+          "wInDeg": 14,
+          "wOutDeg": 16,
+          "wTotalDeg": 30,
+          "betweenness": 0.0429,
+          "closeness": 1.8547,
+          "pctTeamFlow": 16.3
+        },
+        {
+          "mpId": "3869486_5234",
+          "playerName": "Sofyan Amrabat",
+          "position": "Center Defensive Midfield",
+          "isStarter": true,
+          "avgX": 32.06,
+          "avgY": 48.12,
+          "inDeg": 7,
+          "outDeg": 8,
+          "wInDeg": 9,
+          "wOutDeg": 13,
+          "wTotalDeg": 22,
+          "betweenness": 0,
+          "closeness": 1.3011,
+          "pctTeamFlow": 11.96
+        },
+        {
+          "mpId": "3869486_5219",
+          "playerName": "Romain Saïss",
+          "position": "Left Center Back",
+          "isStarter": true,
+          "avgX": 22.45,
+          "avgY": 26.7,
+          "inDeg": 5,
+          "outDeg": 7,
+          "wInDeg": 8,
+          "wOutDeg": 12,
+          "wTotalDeg": 20,
+          "betweenness": 0.0238,
+          "closeness": 1.486,
+          "pctTeamFlow": 10.87
+        },
+        {
+          "mpId": "3869486_6301",
+          "playerName": "Youssef En-Nesyri",
+          "position": "Center Forward",
+          "isStarter": true,
+          "avgX": 58.1,
+          "avgY": 37.29,
+          "inDeg": 7,
+          "outDeg": 4,
+          "wInDeg": 14,
+          "wOutDeg": 5,
+          "wTotalDeg": 19,
+          "betweenness": 0,
+          "closeness": 0.8925,
+          "pctTeamFlow": 10.33
+        },
+        {
+          "mpId": "3869486_23774",
+          "playerName": "Selim Amallah",
+          "position": "Left Center Midfield",
+          "isStarter": true,
+          "avgX": 57.05,
+          "avgY": 30.6,
+          "inDeg": 6,
+          "outDeg": 5,
+          "wInDeg": 10,
+          "wOutDeg": 8,
+          "wTotalDeg": 18,
+          "betweenness": 0.019,
+          "closeness": 1.1369,
+          "pctTeamFlow": 9.78
+        }
+      ]
+    }
+  },
+  "teamStyleTop10": [
+    {
+      "team": "Portugal",
+      "matches": 5,
+      "avgPasses": 436.2,
+      "avgDensity": 0.8164,
+      "avgCentralisation": 0.4182,
+      "avgProgressivePct": 20.25
+    },
+    {
+      "team": "United States",
+      "matches": 4,
+      "avgPasses": 393,
+      "avgDensity": 0.8136,
+      "avgCentralisation": 0.4889,
+      "avgProgressivePct": 23.52
+    },
+    {
+      "team": "England",
+      "matches": 5,
+      "avgPasses": 481,
+      "avgDensity": 0.8091,
+      "avgCentralisation": 0.5176,
+      "avgProgressivePct": 20.59
+    },
+    {
+      "team": "Croatia",
+      "matches": 7,
+      "avgPasses": 480.6,
+      "avgDensity": 0.8026,
+      "avgCentralisation": 0.4825,
+      "avgProgressivePct": 21.48
+    },
+    {
+      "team": "Serbia",
+      "matches": 3,
+      "avgPasses": 315.3,
+      "avgDensity": 0.7909,
+      "avgCentralisation": 0.4705,
+      "avgProgressivePct": 23.12
+    },
+    {
+      "team": "Germany",
+      "matches": 3,
+      "avgPasses": 483.7,
+      "avgDensity": 0.7879,
+      "avgCentralisation": 0.4953,
+      "avgProgressivePct": 23.43
+    },
+    {
+      "team": "South Korea",
+      "matches": 4,
+      "avgPasses": 336,
+      "avgDensity": 0.7795,
+      "avgCentralisation": 0.4645,
+      "avgProgressivePct": 23.65
+    },
+    {
+      "team": "Qatar",
+      "matches": 3,
+      "avgPasses": 327.3,
+      "avgDensity": 0.7788,
+      "avgCentralisation": 0.541,
+      "avgProgressivePct": 20.89
+    },
+    {
+      "team": "Spain",
+      "matches": 4,
+      "avgPasses": 709.5,
+      "avgDensity": 0.7773,
+      "avgCentralisation": 0.5716,
+      "avgProgressivePct": 16.03
+    },
+    {
+      "team": "Switzerland",
+      "matches": 4,
+      "avgPasses": 347,
+      "avgDensity": 0.7773,
+      "avgCentralisation": 0.4588,
+      "avgProgressivePct": 23.44
+    }
+  ],
+  "teamStyleBottom5": [
+    {
+      "team": "Poland",
+      "matches": 4,
+      "avgPasses": 246.8,
+      "avgDensity": 0.6841,
+      "avgCentralisation": 0.4618,
+      "avgProgressivePct": 24.53
+    },
+    {
+      "team": "Saudi Arabia",
+      "matches": 3,
+      "avgPasses": 232,
+      "avgDensity": 0.6788,
+      "avgCentralisation": 0.4503,
+      "avgProgressivePct": 27.9
+    },
+    {
+      "team": "Costa Rica",
+      "matches": 3,
+      "avgPasses": 224.7,
+      "avgDensity": 0.6606,
+      "avgCentralisation": 0.5135,
+      "avgProgressivePct": 26.17
+    },
+    {
+      "team": "Japan",
+      "matches": 4,
+      "avgPasses": 250.3,
+      "avgDensity": 0.6409,
+      "avgCentralisation": 0.5349,
+      "avgProgressivePct": 23.83
+    },
+    {
+      "team": "Iran",
+      "matches": 3,
+      "avgPasses": 177.7,
+      "avgDensity": 0.5849,
+      "avgCentralisation": 0.4882,
+      "avgProgressivePct": 29.65
+    }
+  ],
+  "teamStyleAll": [
+    {
+      "team": "Portugal",
+      "matches": 5,
+      "avgPasses": 436.2,
+      "avgDensity": 0.8164,
+      "avgCentralisation": 0.4182,
+      "avgProgressivePct": 20.25
+    },
+    {
+      "team": "United States",
+      "matches": 4,
+      "avgPasses": 393,
+      "avgDensity": 0.8136,
+      "avgCentralisation": 0.4889,
+      "avgProgressivePct": 23.52
+    },
+    {
+      "team": "England",
+      "matches": 5,
+      "avgPasses": 481,
+      "avgDensity": 0.8091,
+      "avgCentralisation": 0.5176,
+      "avgProgressivePct": 20.59
+    },
+    {
+      "team": "Croatia",
+      "matches": 7,
+      "avgPasses": 480.6,
+      "avgDensity": 0.8026,
+      "avgCentralisation": 0.4825,
+      "avgProgressivePct": 21.48
+    },
+    {
+      "team": "Serbia",
+      "matches": 3,
+      "avgPasses": 315.3,
+      "avgDensity": 0.7909,
+      "avgCentralisation": 0.4705,
+      "avgProgressivePct": 23.12
+    },
+    {
+      "team": "Germany",
+      "matches": 3,
+      "avgPasses": 483.7,
+      "avgDensity": 0.7879,
+      "avgCentralisation": 0.4953,
+      "avgProgressivePct": 23.43
+    },
+    {
+      "team": "South Korea",
+      "matches": 4,
+      "avgPasses": 336,
+      "avgDensity": 0.7795,
+      "avgCentralisation": 0.4645,
+      "avgProgressivePct": 23.65
+    },
+    {
+      "team": "Qatar",
+      "matches": 3,
+      "avgPasses": 327.3,
+      "avgDensity": 0.7788,
+      "avgCentralisation": 0.541,
+      "avgProgressivePct": 20.89
+    },
+    {
+      "team": "Spain",
+      "matches": 4,
+      "avgPasses": 709.5,
+      "avgDensity": 0.7773,
+      "avgCentralisation": 0.5716,
+      "avgProgressivePct": 16.03
+    },
+    {
+      "team": "Switzerland",
+      "matches": 4,
+      "avgPasses": 347,
+      "avgDensity": 0.7773,
+      "avgCentralisation": 0.4588,
+      "avgProgressivePct": 23.44
+    },
+    {
+      "team": "Argentina",
+      "matches": 7,
+      "avgPasses": 440.3,
+      "avgDensity": 0.7753,
+      "avgCentralisation": 0.4831,
+      "avgProgressivePct": 19.03
+    },
+    {
+      "team": "Denmark",
+      "matches": 3,
+      "avgPasses": 437.3,
+      "avgDensity": 0.7727,
+      "avgCentralisation": 0.473,
+      "avgProgressivePct": 23.29
+    },
+    {
+      "team": "Belgium",
+      "matches": 3,
+      "avgPasses": 447.7,
+      "avgDensity": 0.7667,
+      "avgCentralisation": 0.542,
+      "avgProgressivePct": 20.03
+    },
+    {
+      "team": "France",
+      "matches": 7,
+      "avgPasses": 380.4,
+      "avgDensity": 0.7597,
+      "avgCentralisation": 0.4631,
+      "avgProgressivePct": 20.78
+    },
+    {
+      "team": "Canada",
+      "matches": 3,
+      "avgPasses": 311.3,
+      "avgDensity": 0.7576,
+      "avgCentralisation": 0.5385,
+      "avgProgressivePct": 25.62
+    },
+    {
+      "team": "Netherlands",
+      "matches": 5,
+      "avgPasses": 415,
+      "avgDensity": 0.7491,
+      "avgCentralisation": 0.4768,
+      "avgProgressivePct": 24.64
+    },
+    {
+      "team": "Tunisia",
+      "matches": 3,
+      "avgPasses": 293.3,
+      "avgDensity": 0.7485,
+      "avgCentralisation": 0.4522,
+      "avgProgressivePct": 25.59
+    },
+    {
+      "team": "Uruguay",
+      "matches": 3,
+      "avgPasses": 308.3,
+      "avgDensity": 0.7454,
+      "avgCentralisation": 0.524,
+      "avgProgressivePct": 25.06
+    },
+    {
+      "team": "Brazil",
+      "matches": 5,
+      "avgPasses": 440.2,
+      "avgDensity": 0.7436,
+      "avgCentralisation": 0.5159,
+      "avgProgressivePct": 20.22
+    },
+    {
+      "team": "Cameroon",
+      "matches": 3,
+      "avgPasses": 280.7,
+      "avgDensity": 0.7273,
+      "avgCentralisation": 0.4276,
+      "avgProgressivePct": 25.37
+    },
+    {
+      "team": "Wales",
+      "matches": 3,
+      "avgPasses": 290,
+      "avgDensity": 0.7242,
+      "avgCentralisation": 0.5239,
+      "avgProgressivePct": 25.37
+    },
+    {
+      "team": "Australia",
+      "matches": 4,
+      "avgPasses": 274.5,
+      "avgDensity": 0.7136,
+      "avgCentralisation": 0.4567,
+      "avgProgressivePct": 27.49
+    },
+    {
+      "team": "Mexico",
+      "matches": 3,
+      "avgPasses": 311,
+      "avgDensity": 0.7121,
+      "avgCentralisation": 0.5199,
+      "avgProgressivePct": 22.95
+    },
+    {
+      "team": "Morocco",
+      "matches": 7,
+      "avgPasses": 276,
+      "avgDensity": 0.7117,
+      "avgCentralisation": 0.4833,
+      "avgProgressivePct": 25.45
+    },
+    {
+      "team": "Senegal",
+      "matches": 4,
+      "avgPasses": 269.8,
+      "avgDensity": 0.7091,
+      "avgCentralisation": 0.4511,
+      "avgProgressivePct": 24.96
+    },
+    {
+      "team": "Ecuador",
+      "matches": 3,
+      "avgPasses": 335.7,
+      "avgDensity": 0.703,
+      "avgCentralisation": 0.5666,
+      "avgProgressivePct": 22.2
+    },
+    {
+      "team": "Ghana",
+      "matches": 3,
+      "avgPasses": 279.7,
+      "avgDensity": 0.697,
+      "avgCentralisation": 0.5096,
+      "avgProgressivePct": 22.18
+    },
+    {
+      "team": "Poland",
+      "matches": 4,
+      "avgPasses": 246.8,
+      "avgDensity": 0.6841,
+      "avgCentralisation": 0.4618,
+      "avgProgressivePct": 24.53
+    },
+    {
+      "team": "Saudi Arabia",
+      "matches": 3,
+      "avgPasses": 232,
+      "avgDensity": 0.6788,
+      "avgCentralisation": 0.4503,
+      "avgProgressivePct": 27.9
+    },
+    {
+      "team": "Costa Rica",
+      "matches": 3,
+      "avgPasses": 224.7,
+      "avgDensity": 0.6606,
+      "avgCentralisation": 0.5135,
+      "avgProgressivePct": 26.17
+    },
+    {
+      "team": "Japan",
+      "matches": 4,
+      "avgPasses": 250.3,
+      "avgDensity": 0.6409,
+      "avgCentralisation": 0.5349,
+      "avgProgressivePct": 23.83
+    },
+    {
+      "team": "Iran",
+      "matches": 3,
+      "avgPasses": 177.7,
+      "avgDensity": 0.5849,
+      "avgCentralisation": 0.4882,
+      "avgProgressivePct": 29.65
+    }
+  ],
+  "moroccoEvolution": [
+    {
+      "matchId": 3857277,
+      "date": "2022-11-23",
+      "stage": "Group Stage",
+      "opponent": "Croatia",
+      "scoreline": "Morocco 0-0 Croatia",
+      "totalPasses": 266,
+      "progressivePct": 22.26,
+      "V": 11,
+      "E": 73,
+      "density": 0.6636,
+      "centralisation": 0.4667
+    },
+    {
+      "matchId": 3857283,
+      "date": "2022-11-27",
+      "stage": "Group Stage",
+      "opponent": "Belgium",
+      "scoreline": "Belgium 0-2 Morocco",
+      "totalPasses": 256,
+      "progressivePct": 25.78,
+      "V": 11,
+      "E": 82,
+      "density": 0.7455,
+      "centralisation": 0.3889
+    },
+    {
+      "matchId": 3857276,
+      "date": "2022-12-01",
+      "stage": "Group Stage",
+      "opponent": "Canada",
+      "scoreline": "Canada 1-2 Morocco",
+      "totalPasses": 293,
+      "progressivePct": 24.84,
+      "V": 11,
+      "E": 86,
+      "density": 0.7818,
+      "centralisation": 0.4896
+    },
+    {
+      "matchId": 3869220,
+      "date": "2022-12-06",
+      "stage": "Round of 16",
+      "opponent": "Spain",
+      "scoreline": "Morocco 0-0 Spain",
+      "totalPasses": 214,
+      "progressivePct": 29.2,
+      "V": 11,
+      "E": 73,
+      "density": 0.6636,
+      "centralisation": 0.5056
+    },
+    {
+      "matchId": 3869486,
+      "date": "2022-12-10",
+      "stage": "Quarter-finals",
+      "opponent": "Portugal",
+      "scoreline": "Morocco 1-0 Portugal",
+      "totalPasses": 168,
+      "progressivePct": 31.52,
+      "V": 11,
+      "E": 71,
+      "density": 0.6455,
+      "centralisation": 0.4538
+    },
+    {
+      "matchId": 3869552,
+      "date": "2022-12-14",
+      "stage": "Semi-finals",
+      "opponent": "France",
+      "scoreline": "France 2-0 Morocco",
+      "totalPasses": 444,
+      "progressivePct": 21.55,
+      "V": 11,
+      "E": 77,
+      "density": 0.7,
+      "centralisation": 0.538
+    },
+    {
+      "matchId": 3869684,
+      "date": "2022-12-17",
+      "stage": "3rd Place Final",
+      "opponent": "Croatia",
+      "scoreline": "Croatia 2-1 Morocco",
+      "totalPasses": 291,
+      "progressivePct": 22.97,
+      "V": 11,
+      "E": 86,
+      "density": 0.7818,
+      "centralisation": 0.5404
+    }
+  ],
+  "longestGoalChains": [
+    {
+      "matchId": 3857271,
+      "stage": "Group Stage",
+      "match": "England vs Iran",
+      "team": "England",
+      "minute": 89,
+      "passCount": 35,
+      "sequence": "Declan Rice → Jude Bellingham → Luke Shaw → Jude Bellingham → Luke Shaw → Jude Bellingham → Declan Rice → Jude Bellingham → Phil Foden → Jude Bellingham → Declan Rice → John Stones → Declan Rice → Kieran Trippier → John Stones → Eric Dier → Luke Shaw → Jordan Pickford → John Stones → Luke Shaw → Jack Grealish → Jude Bellingham → Luke Shaw → Jude Bellingham → John Stones → Marcus Rashford → John Stones → Jude Bellingham → Eric Dier → Luke Shaw → Eric Dier → John Stones → Marcus Rashford → Jude Bellingham → Callum Wilson → Jack Grealish",
+      "xG": 0.6263
+    },
+    {
+      "matchId": 3857299,
+      "stage": "Group Stage",
+      "match": "South Korea vs Ghana",
+      "team": "Ghana",
+      "minute": 33,
+      "passCount": 31,
+      "sequence": "Lawrence Ati-Zigi → Mohamed Salisu → Salis Abdul Samed → Daniel Amartey → Thomas Partey → Mohammed Kudus → Gideon Mensah → André Ayew → Thomas Partey → André Ayew → Mohamed Salisu → André Ayew → Jordan Ayew → Gideon Mensah → Mohamed Salisu → Daniel Amartey → Thomas Partey → Daniel Amartey → Salis Abdul Samed → Thomas Partey → Mohamed Salisu → Gideon Mensah → Iñaki Williams → Jordan Ayew → Gideon Mensah → Salis Abdul Samed → Daniel Amartey → Thomas Partey → Salis Abdul Samed → Gideon Mensah → Jordan Ayew → Mohammed Kudus",
+      "xG": 0.2008
+    },
+    {
+      "matchId": 3857264,
+      "stage": "Group Stage",
+      "match": "Poland vs Argentina",
+      "team": "Argentina",
+      "minute": 66,
+      "passCount": 27,
+      "sequence": "Nicolás Tagliafico → Leandro Paredes → Cristian Romero → Enzo Fernandez → Rodrigo De Paul → Lionel Messi → Rodrigo De Paul → Lionel Messi → Leandro Paredes → Enzo Fernandez → Nicolás Otamendi → Nicolás Tagliafico → Leandro Paredes → Enzo Fernandez → Rodrigo De Paul → Nahuel Molina → Rodrigo De Paul → Lionel Messi → Nahuel Molina → Rodrigo De Paul → Nahuel Molina → Leandro Paredes → Alexis MacAllister → Rodrigo De Paul → Alexis MacAllister → Leandro Paredes → Enzo Fernandez → Julián Álvarez",
+      "xG": 0.1005
+    },
+    {
+      "matchId": 3857291,
+      "stage": "Group Stage",
+      "match": "Spain vs Costa Rica",
+      "team": "Spain",
+      "minute": 20,
+      "passCount": 26,
+      "sequence": "Sergio Busquets → Pedri → Daniel Olmo → Marco Asensio Willemsen → Sergio Busquets → Rodri → César Azpilicueta → Sergio Busquets → Marco Asensio Willemsen → Sergio Busquets → Pedri → Jordi Alba → Marco Asensio Willemsen → Sergio Busquets → Rodri → César Azpilicueta → Ferrán Torres → César Azpilicueta → Aymeric Laporte → Rodri → César Azpilicueta → Rodri → Aymeric Laporte → Rodri → Sergio Busquets → Jordi Alba → Marco Asensio Willemsen",
+      "xG": 0.0922
+    },
+    {
+      "matchId": 3857291,
+      "stage": "Group Stage",
+      "match": "Spain vs Costa Rica",
+      "team": "Spain",
+      "minute": 91,
+      "passCount": 23,
+      "sequence": "Unai Simón → Alejandro Balde → Daniel Olmo → Carlos Soler → Koke → Aymeric Laporte → Alejandro Balde → Gavi → Nico Williams → César Azpilicueta → Rodri → Aymeric Laporte → Koke → Carlos Soler → Alejandro Balde → Daniel Olmo → Koke → César Azpilicueta → Nico Williams → Gavi → Nico Williams → Álvaro Morata → Daniel Olmo → Álvaro Morata",
+      "xG": 0.1637
+    },
+    {
+      "matchId": 3869117,
+      "stage": "Round of 16",
+      "match": "Netherlands vs United States",
+      "team": "Netherlands",
+      "minute": 9,
+      "passCount": 21,
+      "sequence": "Daley Blind → Virgil van Dijk → Andries Noppert → Virgil van Dijk → Frenkie de Jong → Virgil van Dijk → Denzel Dumfries → Jurriën Timber → Andries Noppert → Frenkie de Jong → Jurriën Timber → Frenkie de Jong → Virgil van Dijk → Nathan Aké → Daley Blind → Memphis Depay → Marten de Roon → Davy Klaassen → Memphis Depay → Cody Gakpo → Denzel Dumfries → Memphis Depay",
+      "xG": 0.1618
+    },
+    {
+      "matchId": 3857291,
+      "stage": "Group Stage",
+      "match": "Spain vs Costa Rica",
+      "team": "Spain",
+      "minute": 53,
+      "passCount": 19,
+      "sequence": "Pedri → Aymeric Laporte → Jordi Alba → Sergio Busquets → Jordi Alba → Sergio Busquets → Gavi → Sergio Busquets → Pedri → Aymeric Laporte → Rodri → Pedri → Daniel Olmo → Pedri → Gavi → Sergio Busquets → César Azpilicueta → Ferrán Torres → Gavi → Ferrán Torres",
+      "xG": 0.105
+    },
+    {
+      "matchId": 3869254,
+      "stage": "Round of 16",
+      "match": "Portugal vs Switzerland",
+      "team": "Portugal",
+      "minute": 91,
+      "passCount": 18,
+      "sequence": "Diogo Costa → Pepe → Rúben Neves → Rúben Dias → Raphaël Guerreiro → Rafael Leão → Rúben Neves → Pepe → Diogo Dalot → Pepe → Vitinha → Cristiano Ronaldo → Diogo Dalot → Rúben Neves → Rúben Dias → Raphaël Guerreiro → Rafael Leão → Raphaël Guerreiro → Rafael Leão",
+      "xG": 0.0103
+    },
+    {
+      "matchId": 3857264,
+      "stage": "Group Stage",
+      "match": "Poland vs Argentina",
+      "team": "Argentina",
+      "minute": 45,
+      "passCount": 17,
+      "sequence": "Lionel Messi → Enzo Fernandez → Rodrigo De Paul → Cristian Romero → Nicolás Otamendi → Cristian Romero → Nicolás Otamendi → Marcos Acuña → Nicolás Otamendi → Enzo Fernandez → Cristian Romero → Lionel Messi → Rodrigo De Paul → Cristian Romero → Nahuel Molina → Ángel Di María → Nahuel Molina → Alexis MacAllister",
+      "xG": 0.1075
+    },
+    {
+      "matchId": 3869486,
+      "stage": "Quarter-finals",
+      "match": "Morocco vs Portugal",
+      "team": "Morocco",
+      "minute": 41,
+      "passCount": 15,
+      "sequence": "Achraf Hakimi → Yahia Attiyat allah → Sofiane Boufal → Sofyan Amrabat → Yassine Bounou → Jawad El Yamiq → Yassine Bounou → Sofyan Amrabat → Azzedine Ounahi → Hakim Ziyech → Sofiane Boufal → Azzedine Ounahi → Sofiane Boufal → Azzedine Ounahi → Yahia Attiyat allah → Youssef En-Nesyri",
+      "xG": 0.2003
+    },
+    {
+      "matchId": 3857261,
+      "stage": "Group Stage",
+      "match": "Wales vs England",
+      "team": "England",
+      "minute": 67,
+      "passCount": 14,
+      "sequence": "Kieran Trippier → Jordan Henderson → Trent Alexander-Arnold → Marcus Rashford → Trent Alexander-Arnold → John Stones → Jordan Pickford → Harry Maguire → Kieran Trippier → Harry Maguire → Jordan Pickford → John Stones → Trent Alexander-Arnold → Kalvin Phillips → Marcus Rashford",
+      "xG": 0.0966
+    },
+    {
+      "matchId": 3857270,
+      "stage": "Group Stage",
+      "match": "Portugal vs Uruguay",
+      "team": "Portugal",
+      "minute": 53,
+      "passCount": 14,
+      "sequence": "Diogo Costa → Rúben Dias → Rúben Neves → Raphaël Guerreiro → Rúben Dias → Rúben Neves → Pepe → William Carvalho → Cristiano Ronaldo → William Carvalho → João Cancelo → Rúben Dias → Bernardo Silva → Raphaël Guerreiro → Bruno Fernandes",
+      "xG": 0.0078
+    },
+    {
+      "matchId": 3857290,
+      "stage": "Group Stage",
+      "match": "Switzerland vs Cameroon",
+      "team": "Switzerland",
+      "minute": 47,
+      "passCount": 13,
+      "sequence": "Ricardo Rodríguez → Djibril Sow → Ricardo Rodríguez → Djibril Sow → Manuel Akanji → Silvan Widmer → Manuel Akanji → Nico Elvedi → Ricardo Rodríguez → Ruben Vargas → Granit Xhaka → Remo Freuler → Xherdan Shaqiri → Breel Embolo",
+      "xG": 0.5519
+    },
+    {
+      "matchId": 3857281,
+      "stage": "Group Stage",
+      "match": "Croatia vs Canada",
+      "team": "Croatia",
+      "minute": 43,
+      "passCount": 12,
+      "sequence": "Mateo Kovačić → Marcelo Brozović → Luka Modrić → Borna Sosa → Ivan Perišić → Mateo Kovačić → Luka Modrić → Joško Gvardiol → Dejan Lovren → Josip Juranović → Andrej Kramarić → Josip Juranović → Marko Livaja",
+      "xG": 0.1392
+    },
+    {
+      "matchId": 3869219,
+      "stage": "Round of 16",
+      "match": "Japan vs Croatia",
+      "team": "Croatia",
+      "minute": 54,
+      "passCount": 12,
+      "sequence": "Marcelo Brozović → Luka Modrić → Borna Barišić → Luka Modrić → Marcelo Brozović → Mateo Kovačić → Luka Modrić → Josip Juranović → Andrej Kramarić → Marcelo Brozović → Josip Juranović → Dejan Lovren → Ivan Perišić",
+      "xG": 0.0268
+    }
+  ],
+  "topShotCombos": [
+    {
+      "team": "France",
+      "combo": "Kylian Mbappé → Marcus Thuram → Kylian Mbappé",
+      "shots": 3,
+      "goals": 2,
+      "totalXg": 0.178
+    },
+    {
+      "team": "United States",
+      "combo": "Weston McKennie → Timothy Weah → Sergiño Dest",
+      "shots": 3,
+      "goals": 0,
+      "totalXg": 0.146
+    },
+    {
+      "team": "Portugal",
+      "combo": "Bernardo Silva → João Félix → Gonçalo Ramos",
+      "shots": 2,
+      "goals": 1,
+      "totalXg": 0.539
+    },
+    {
+      "team": "France",
+      "combo": "Dayotchanculle Upamecano → Kylian Mbappé → Olivier Giroud",
+      "shots": 2,
+      "goals": 2,
+      "totalXg": 0.455
+    },
+    {
+      "team": "Mexico",
+      "combo": "Luis Chávez → Hirving Lozano → Orbelín Pineda",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.37
+    },
+    {
+      "team": "France",
+      "combo": "Theo Hernández → Antoine Griezmann → Olivier Giroud",
+      "shots": 2,
+      "goals": 1,
+      "totalXg": 0.326
+    },
+    {
+      "team": "Croatia",
+      "combo": "Mateo Kovačić → Ivan Perišić → Andrej Kramarić",
+      "shots": 2,
+      "goals": 1,
+      "totalXg": 0.281
+    },
+    {
+      "team": "Spain",
+      "combo": "Jordi Alba → Pedri → Daniel Olmo",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.225
+    },
+    {
+      "team": "Germany",
+      "combo": "Jamal Musiala → David Raum → Serge Gnabry",
+      "shots": 2,
+      "goals": 1,
+      "totalXg": 0.201
+    },
+    {
+      "team": "Brazil",
+      "combo": "Raphinha → Lucas Paquetá → Raphinha",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.2
+    },
+    {
+      "team": "Spain",
+      "combo": "Sergio Busquets → Pedri → Marco Asensio Willemsen",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.198
+    },
+    {
+      "team": "France",
+      "combo": "Kylian Mbappé → Theo Hernández → Adrien Rabiot",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.19
+    },
+    {
+      "team": "Ecuador",
+      "combo": "Moisés Caicedo → Angelo Preciado → Enner Valencia",
+      "shots": 2,
+      "goals": 1,
+      "totalXg": 0.184
+    },
+    {
+      "team": "Argentina",
+      "combo": "Rodrigo De Paul → Ángel Di María → Lionel Messi",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.136
+    },
+    {
+      "team": "Brazil",
+      "combo": "Alex Sandro → Vinícius Júnior → Neymar",
+      "shots": 2,
+      "goals": 0,
+      "totalXg": 0.133
+    }
+  ],
+  "topPassingDuos": [
+    {
+      "team": "Spain",
+      "playerA": "Aymeric Laporte",
+      "playerB": "Rodri",
+      "matches": 3,
+      "totalPasses": 245
+    },
+    {
+      "team": "England",
+      "playerA": "John Stones",
+      "playerB": "Harry Maguire",
+      "matches": 5,
+      "totalPasses": 218
+    },
+    {
+      "team": "Croatia",
+      "playerA": "Dejan Lovren",
+      "playerB": "Joško Gvardiol",
+      "matches": 6,
+      "totalPasses": 201
+    },
+    {
+      "team": "Croatia",
+      "playerA": "Luka Modrić",
+      "playerB": "Marcelo Brozović",
+      "matches": 6,
+      "totalPasses": 182
+    },
+    {
+      "team": "Brazil",
+      "playerA": "Thiago Silva",
+      "playerB": "Marquinhos",
+      "matches": 4,
+      "totalPasses": 181
+    },
+    {
+      "team": "England",
+      "playerA": "Harry Maguire",
+      "playerB": "Luke Shaw",
+      "matches": 5,
+      "totalPasses": 176
+    },
+    {
+      "team": "Spain",
+      "playerA": "Jordi Alba",
+      "playerB": "Pedri",
+      "matches": 4,
+      "totalPasses": 171
+    },
+    {
+      "team": "Morocco",
+      "playerA": "Hakim Ziyech",
+      "playerB": "Achraf Hakimi",
+      "matches": 7,
+      "totalPasses": 170
+    },
+    {
+      "team": "Croatia",
+      "playerA": "Mateo Kovačić",
+      "playerB": "Marcelo Brozović",
+      "matches": 6,
+      "totalPasses": 169
+    },
+    {
+      "team": "Argentina",
+      "playerA": "Rodrigo De Paul",
+      "playerB": "Nahuel Molina",
+      "matches": 7,
+      "totalPasses": 167
+    },
+    {
+      "team": "Croatia",
+      "playerA": "Dejan Lovren",
+      "playerB": "Josip Juranović",
+      "matches": 6,
+      "totalPasses": 164
+    },
+    {
+      "team": "Argentina",
+      "playerA": "Nicolás Otamendi",
+      "playerB": "Cristian Romero",
+      "matches": 7,
+      "totalPasses": 164
+    },
+    {
+      "team": "Spain",
+      "playerA": "Aymeric Laporte",
+      "playerB": "Jordi Alba",
+      "matches": 3,
+      "totalPasses": 164
+    },
+    {
+      "team": "Belgium",
+      "playerA": "Jan Vertonghen",
+      "playerB": "Toby Alderweireld",
+      "matches": 3,
+      "totalPasses": 160
+    },
+    {
+      "team": "Croatia",
+      "playerA": "Mateo Kovačić",
+      "playerB": "Luka Modrić",
+      "matches": 7,
+      "totalPasses": 149
+    }
+  ],
+  "substitutionImpact": [
+    {
+      "match": "Argentina vs France (Final)",
+      "team": "France",
+      "event": "41st-min double tactical substitution (Giroud & Dembélé OFF → Thuram & Kolo Muani ON)",
+      "splitMinute": 40,
+      "before": {
+        "passes": 116,
+        "passesPerMin": 2.9,
+        "activeNodes": 11,
+        "uniqueLinks": 57,
+        "density": 0.5182,
+        "avgPassLength": 19.63,
+        "progressivePct": 19.83,
+        "underPressurePct": 11.21
+      },
+      "after": {
+        "passes": 318,
+        "passesPerMin": 3.98,
+        "activeNodes": 15,
+        "uniqueLinks": 121,
+        "density": 0.5762,
+        "avgPassLength": 20.3,
+        "progressivePct": 21.38,
+        "underPressurePct": 12.58
+      }
+    },
+    {
+      "match": "Argentina vs France (Final)",
+      "team": "Argentina",
+      "event": "64th-min substitution (Di María OFF → Marcos Acuña ON)",
+      "splitMinute": 63,
+      "before": {
+        "passes": 317,
+        "passesPerMin": 5.03,
+        "activeNodes": 11,
+        "uniqueLinks": 77,
+        "density": 0.7,
+        "avgPassLength": 18.65,
+        "progressivePct": 19.87,
+        "underPressurePct": 3.79
+      },
+      "after": {
+        "passes": 243,
+        "passesPerMin": 4.26,
+        "activeNodes": 16,
+        "uniqueLinks": 101,
+        "density": 0.4208,
+        "avgPassLength": 18.04,
+        "progressivePct": 26.75,
+        "underPressurePct": 4.12
+      }
+    }
+  ],
+  "redCardAnalysis": [
+    {
+      "matchId": 3857273,
+      "match": "Wales 0-2 Iran",
+      "stage": "Group Stage",
+      "team": "Wales",
+      "player": "Wayne Hennessey",
+      "cardType": "Red Card",
+      "minute": 83,
+      "matchEndMinute": 100,
+      "before": {
+        "passes": 415,
+        "passesPerMin": 5,
+        "activeNodes": 14,
+        "uniqueLinks": 104,
+        "density": 0.5714,
+        "avgPassLength": 20.59,
+        "progressivePct": 26.27,
+        "underPressurePct": 13.73
+      },
+      "after": {
+        "passes": 23,
+        "passesPerMin": 1.35,
+        "activeNodes": 10,
+        "uniqueLinks": 18,
+        "density": 0.2,
+        "avgPassLength": 28.47,
+        "progressivePct": 30.43,
+        "underPressurePct": 17.39
+      }
+    },
+    {
+      "matchId": 3869321,
+      "match": "Netherlands 2-2 Argentina",
+      "stage": "Quarter-finals",
+      "team": "Netherlands",
+      "player": "Denzel Dumfries",
+      "cardType": "Second Yellow",
+      "minute": 127,
+      "matchEndMinute": 121,
+      "before": {
+        "passes": 572,
+        "passesPerMin": 4.5,
+        "activeNodes": 16,
+        "uniqueLinks": 144,
+        "density": 0.6,
+        "avgPassLength": 21.19,
+        "progressivePct": 28.32,
+        "underPressurePct": 9.79
+      },
+      "after": {
+        "passes": 0,
+        "passesPerMin": 0,
+        "activeNodes": 0,
+        "uniqueLinks": 0,
+        "density": 0,
+        "avgPassLength": 0,
+        "progressivePct": 0,
+        "underPressurePct": 0
+      }
+    },
+    {
+      "matchId": 3869486,
+      "match": "Morocco 1-0 Portugal",
+      "stage": "Quarter-finals",
+      "team": "Morocco",
+      "player": "Walid Cheddira",
+      "cardType": "Second Yellow",
+      "minute": 92,
+      "matchEndMinute": 97,
+      "before": {
+        "passes": 180,
+        "passesPerMin": 1.96,
+        "activeNodes": 13,
+        "uniqueLinks": 84,
+        "density": 0.5385,
+        "avgPassLength": 20.98,
+        "progressivePct": 30,
+        "underPressurePct": 7.78
+      },
+      "after": {
+        "passes": 4,
+        "passesPerMin": 0.8,
+        "activeNodes": 5,
+        "uniqueLinks": 3,
+        "density": 0.15,
+        "avgPassLength": 54.77,
+        "progressivePct": 100,
+        "underPressurePct": 25
+      }
+    },
+    {
+      "matchId": 3857280,
+      "match": "Cameroon 1-0 Brazil",
+      "stage": "Group Stage",
+      "team": "Cameroon",
+      "player": "Vincent Aboubakar",
+      "cardType": "Second Yellow",
+      "minute": 92,
+      "matchEndMinute": 99,
+      "before": {
+        "passes": 251,
+        "passesPerMin": 2.73,
+        "activeNodes": 14,
+        "uniqueLinks": 90,
+        "density": 0.4945,
+        "avgPassLength": 22.75,
+        "progressivePct": 28.29,
+        "underPressurePct": 12.75
+      },
+      "after": {
+        "passes": 3,
+        "passesPerMin": 0.43,
+        "activeNodes": 3,
+        "uniqueLinks": 2,
+        "density": 0.3333,
+        "avgPassLength": 46.18,
+        "progressivePct": 66.67,
+        "underPressurePct": 33.33
+      }
+    }
+  ],
+  "localBenchmark": {
+    "rawEdgesCount": 56346,
+    "aggEdgesCount": 15206,
+    "edgeReductionFactor": 3.71,
+    "matchNetworkRawScan": {
+      "medianMs": 5.568,
+      "p95Ms": 6.287,
+      "resultSize": 129
+    },
+    "matchNetworkAggScan": {
+      "medianMs": 0.319,
+      "p95Ms": 0.614,
+      "resultSize": 129
+    },
+    "matchNetworkAggIndexed": {
+      "medianMs": 0,
+      "p95Ms": 0.009,
+      "resultSize": 129
+    },
+    "tournamentDegreeRaw": {
+      "medianMs": 7.701,
+      "p95Ms": 8.142,
+      "resultSize": 1957
+    },
+    "tournamentDegreeAgg": {
+      "medianMs": 0.837,
+      "p95Ms": 1.227,
+      "resultSize": 1957
+    }
+  }
+}

@@ -1,0 +1,4 @@
+neo4j>=5.25.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+networkx>=3.3
